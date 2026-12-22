@@ -1,4 +1,4 @@
-// Sarthak & Shivangi Royal Wedding Interactive Scripts
+// Soumya & Aayush Royal Wedding Interactive Scripts
 
 document.addEventListener("DOMContentLoaded", () => {
   initScrollAnimations();
@@ -49,7 +49,7 @@ function initDateReveal() {
 
 /* 3. Live Countdown Timer */
 function initCountdownTimer() {
-  const weddingDate = new Date("November 11, 2026 12:00:00").getTime();
+  const weddingDate = new Date("March 6, 2026 07:00:00").getTime();
 
   function updateTimer() {
     const now = new Date().getTime();
