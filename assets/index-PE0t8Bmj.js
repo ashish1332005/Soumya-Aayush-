@@ -229,13 +229,13 @@ d.jsxs(he.div, {
         animate: {opacity: 1, y: 0},
         transition: {duration: 1.2, ease: "easeOut"},
         className: "absolute inset-x-0 z-20 flex flex-col items-center text-center px-4 max-w-sm pointer-events-none",
-        style: { top: "20%", left: 0, right: 0, marginLeft: "auto", marginRight: "auto", width: "100%", maxWidth: "360px" },
+        style: { top: "24%", left: 0, right: 0, marginLeft: "auto", marginRight: "auto", width: "100%", maxWidth: "360px" },
         children: [
           d.jsx("img", {
-            src: "/assets/wedding/as_monogram.jpg",
+            src: "/assets/wedding/as_monogram_transparent.png",
             alt: "Aayush and Soumya monogram",
-            className: "object-contain drop-shadow-[0_2px_8px_rgba(255,255,255,0.9)]",
-            style: { width: "120px", height: "auto", marginBottom: "8px", mixBlendMode: "multiply", borderRadius: "12px" }
+            className: "object-contain drop-shadow-[0_2px_6px_rgba(255,255,255,0.85)]",
+            style: { width: "68px", height: "auto", marginBottom: "4px" }
           }),
           d.jsxs("div", {
             className: "space-y-0.5",
@@ -243,7 +243,7 @@ d.jsxs(he.div, {
               d.jsx("h1", { className: "hero-couple-name", children: "Soumya" }),
               d.jsxs("div", { className: "flex items-center justify-center gap-3 text-[#8b6534] my-0.5", children: [
                 d.jsx("span", {className: "w-8 sm:w-12 h-px bg-[#8b6534]/50"}),
-                d.jsx("span", {className: "text-3xl sm:text-4xl italic text-[#8b6534]", children: "with"}),
+                d.jsx("span", {className: "text-xl sm:text-2xl italic text-[#8b6534]", children: "with"}),
                 d.jsx("span", {className: "w-8 sm:w-12 h-px bg-[#8b6534]/50"})
               ]}),
               d.jsx("h2", { className: "hero-couple-name", children: "Aayush" })
@@ -530,7 +530,7 @@ function bV(){
               d.jsx("h3", {
                 className: "text-2xl sm:text-3xl md:text-4xl text-[#fff8ec] font-normal tracking-wide drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] invitation-host-name",
                 style: {fontFamily: "'Alex Brush', 'Great Vibes', cursive"},
-                children: "Jeewan Singh Chhajed – Shakuntala Devi Chhajed"
+                children: d.jsxs(d.Fragment, { children: ["Jeewan Singh Chhajed", d.jsx("br", {}), "Shakuntala Devi Chhajed"] })
               }),
               d.jsx("p", {
                 className: "text-xs sm:text-sm md:text-base text-[#f5e7c7] italic invitation-host-copy",
@@ -621,9 +621,9 @@ function jV(){
       alt: "Elegant beige embroidered wedding stationery for 6 March",
       month: "March", day: "6", weekday: "Saturday",
       events: [
-        { title: "Join Us by the Blessings of God", note: "Vinayak Sthapna – 7 am onwards", time: "Mangal Kalash – 8 am onwards", place: "Breakfast – 8:30 am onwards" },
-        { title: "Carnival Bloom & Haldi", note: "Come embrace a bright colourful afternoon full of cheer with haldi, laughter and memories we'll hold dear.", time: "Lunch – 1 pm onwards" },
-        { title: "Sangeet", note: "Let's dance, let's sing, let our hearts take flight, as we celebrate this love under the stars tonight.", time: "Dinner – 6:30 pm onwards", place: "Sangeet – 8:00 pm onwards" }
+        { title: "Blessings of God", note: "Vinayak Sthapna – 7 am onwards", time: "Mangal Kalash – 8 am onwards", place: "Breakfast – 8:30 am onwards" },
+        { title: "Carnival Bloom & Haldi", note: "A bright colourful afternoon of haldi, laughter & memories we'll hold dear.", time: "Lunch – 1 pm onwards" },
+        { title: "Sangeet", note: "Dance, sing & celebrate love under the stars tonight.", time: "Dinner – 6:30 pm onwards", place: "Sangeet – 8:00 pm onwards" }
       ]
     },
     {
@@ -631,9 +631,9 @@ function jV(){
       alt: "Elegant beige embroidered invitation frame for 7 March",
       month: "March", day: "7", weekday: "Sunday",
       events: [
-        { title: "Wedding Celebrations", note: "Breakfast – 8 am onwards", time: "Baarat Swagat, Toran – 10:30 am onwards", place: "Pheras – 11 am onwards" },
-        { title: "Sajjangot & Reception", time: "Sajjangot (Lunch) – 12:30 pm onwards", place: "Reception – 7 pm onwards" },
-        { title: "Sacred Vows", note: "With loved ones near and promises true, we begin the journey of a lifetime, as one not two." }
+        { title: "Wedding Ceremony", note: "Breakfast – 8 am onwards", time: "Baarat Swagat, Toran – 10:30 am", place: "Pheras – 11 am onwards" },
+        { title: "Sajjangot & Reception", time: "Sajjangot (Lunch) – 12:30 pm", place: "Reception – 7 pm onwards" },
+        { title: "Sacred Vows", note: "With loved ones near and promises true, we begin a lifetime as one not two." }
       ]
     }
   ];
