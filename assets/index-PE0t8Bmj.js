@@ -623,7 +623,7 @@ function jV(){
       events: [
         { title: "Blessings of God", note: "Vinayak Sthapna – 7 am onwards", time: "Mangal Kalash – 8 am onwards", place: "Breakfast – 8:30 am onwards" },
         { title: "Carnival Bloom & Haldi", note: "A bright colourful afternoon of haldi, laughter & memories we'll hold dear.", time: "Lunch – 1 pm onwards" },
-        { title: "Sangeet", note: "Dance, sing & celebrate love under the stars tonight.", time: "Dinner – 6:30 pm onwards", place: "Sangeet – 8:00 pm onwards" }
+        { title: "Sangeet", note: "Dance, sing & celebrate love under the stars tonight.", time: "Dinner – 6:30 pm onwards", place: "Sangeet – 8:00 pm\nonwards" }
       ]
     },
     {
