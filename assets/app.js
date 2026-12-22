@@ -49,7 +49,7 @@ function initDateReveal() {
 
 /* 3. Live Countdown Timer */
 function initCountdownTimer() {
-  const weddingDate = new Date("March 6, 2026 07:00:00").getTime();
+  const weddingDate = new Date("March 6, 2027 07:00:00").getTime();
 
   function updateTimer() {
     const now = new Date().getTime();
