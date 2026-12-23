@@ -219,6 +219,7 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
   const endedRef = m.useRef(!1);
   const onEndedPropRef = m.useRef(e);
   const [videoDone, setVideoDone] = m.useState(!1);
+  const [videoFailed, setVideoFailed] = m.useState(!1);
 
   m.useEffect(() => {
     onEndedPropRef.current = e;
@@ -239,11 +240,10 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
     if (!t || startedRef.current) return;
     startedRef.current = !0;
     const v = videoRef.current;
-    if (!v) { markDone(); return; }
-    try { v.currentTime = 0; } catch {}
+    if (!v) { setVideoFailed(!0); markDone(); return; }
     const p = v.play();
     if (p && typeof p.catch === "function") {
-      p.catch(() => { markDone(); });
+      p.catch(() => { setVideoFailed(!0); markDone(); });
     }
   }, [t, markDone]);
 
@@ -258,7 +258,7 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
   return d.jsxs("section", {
     className: "ss-opening relative w-full min-h-screen overflow-hidden bg-[#fcfbf9]",
     children: [
-      d.jsx("img", {
+      videoFailed && d.jsx("img", {
         src: "/assets/wedding/intro-poster.jpg",
         alt: "Floral wedding archway",
         className: "absolute inset-0 w-full h-full object-cover object-center",
@@ -267,13 +267,12 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
       d.jsx("video", {
         ref: videoRef,
         src: "/assets/wedding/intro-video.mp4",
-        poster: "/assets/wedding/intro-poster.jpg",
         muted: !0,
         playsInline: !0,
         preload: "auto",
         onTimeUpdate: handleTimeUpdate,
         onEnded: markDone,
-        onError: markDone,
+        onError: () => { setVideoFailed(!0); markDone(); },
         className: "absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
       }),
       d.jsx("div", { className: "ss-opening-wash", "aria-hidden": !0 }),
