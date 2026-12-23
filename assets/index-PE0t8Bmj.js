@@ -215,23 +215,45 @@ days until we
 say “I do.”`,"countdown.days":"Days","countdown.hours":"Hours","countdown.minutes":"Minutes","countdown.seconds":"Seconds","welcome.title":"Welcome","welcome.text":"Together with their families, Alessia and Matteo request the honour of your presence at the celebration of their marriage on the shores of Lake Como, Italy.","events.title":"Shree Mahaveeray Namah","events.subtitle":"The Wedding Invitation","events.date":"6-7TH MARCH 2027","events.openMaps":"View on Map","program.sectionTitle":"Order of events","program.sectionSubtitle":"Itinerary","program.sectionDates":"11 – 12 September 2027","program.hinduTitle":"Pyaar Ka rang","program.hinduTitleLine2":"(Henna & haldi hues)","program.hinduDate":"11th November / Wednesday","program.hinduVenue":"12PM- 4PM (AT POOL GARDEN)","program.hinduEvent1":"Arrival at the villa","program.hinduEvent2":"Aperitivo on the terrace","program.hinduEvent3":"Photos by the lake","program.hinduEvent4":"Welcome dinner","program.hinduEvent5":"Departure","program.hinduShuttle":"Boat transfer from Bellagio pier at 6:30 PM","program.activityTitle":"SHAAM SHANDAAR","program.activityTitleLine2":"(Glitz ,Glam and dance)","program.activityDate":"11th November / Wednesday","program.activityVenue":"9.30pm onwards (AT PUSHKARA BAAGH)","program.activityEvent1":"Return from the welcome party","program.activityEvent2":"Sunset boat tour of the lake","program.activityShuttle":"Kindly let us know in your RSVP so we may arrange it.","program.catholicTitle":"BAND BAAJA BARAAT","program.catholicTitleLine2":"THE SACRED SEVEN","program.catholicDate":"12th November, thursday","program.catholicVenue":"12PM (AT PALM DECK)","program.catholicEvent1":"Arrival at the venue","program.catholicEvent2":"Ceremony begins","program.catholicEvent3":"Ceremony ends + Photos","program.catholicEvent4":"Departure to the reception","program.catholicShuttle":"Boat transfer from Bellagio at 4:15 PM","program.receptionTitle":"DUNE AT DUSK","program.receptionTitleLine2":"(Arabian night under starry light)","program.receptionDate":"12th November, Thursday","program.receptionVenue":"10pm onwards (AT DESERT DUNES)","program.receptionEvent1":"Aperitivo hour","program.receptionEvent2":"Dinner and dancing","program.receptionEvent3":"Couple’s send-off by boat","program.receptionEvent4":"Reception ends","program.receptionShuttle":"Boat transfer from Villa Cipressi at 7:45 PM","dress.title":"Dress Code","dress.hinduTitle":"Lakeside Aperitivo","dress.hinduDate":"11 September · Welcome Party","dress.hinduAttire":"Summer cocktail attire in soft citrus and linen tones, inspired by the gardens of Lake Como.","dress.catholicTitle":"Italian Garden Formal","dress.catholicDate":"12 September · Ceremony","dress.catholicAttire":"Formal attire. A palette inspired by the lake — deep greens, ivory and soft blues.","dress.weddingTitle":"Italian Garden Formal","dress.weddingDate":"12 September · Reception","dress.weddingAttire":"Black-tie optional. Elegant formalwear for an evening on the terrace.","accommodation.title":"Where to Stay","accommodation.subtitle":"Recommended hotels near our venues","accommodation.recommend":`Please contact Como Lake Travel for the A&M Wedding 2027 for more information on room blocks and rates.
 stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & breakfast","accommodation.bookingSoon":"Promo code: A&MWedding2027","gifts.title":"Wedding Gift","gifts.text":"Your presence is our greatest gift.","gifts.details":"Registry Links (Coming Soon)","rsvp.title":"RSVP SLIDE","rsvp.subtitle":"PLEASE NOTE THE INVITATION IS EXCLUSIVELY FOR YOU","rsvp.attend":"WILL YOU ATTEND *","rsvp.yes":"YES, I’LL BE THERE","rsvp.no":"Sorry, I can’t make it","rsvp.fullName":"FULL NAME *","rsvp.enterName":"Enter your name","rsvp.howMany":"Number of guests in your party","rsvp.person1":"Principal guest","rsvp.personN":"Guest","rsvp.name":"Full name","rsvp.email":"Email address","rsvp.phone":"CONTACT","rsvp.whichEvents":"Which events will you be attending? *","rsvp.eventHindu":"YES, I’LL BE THERE","rsvp.eventCatholic":"Sorry, I can’t make it","rsvp.eventReception":"NOT SURE, 50-50","rsvp.foodAllergies":"Dietary requirements / Food allergies","rsvp.foodAllergiesPlaceholder":"e.g. nut allergy, gluten-free, vegetarian…","rsvp.childrenQuestion":"Will any children be accompanying you?","rsvp.childrenCount":"Number of children","rsvp.childrenYes":"Yes","rsvp.childrenNo":"No","rsvp.childLabel":"Child","rsvp.childName":"Child’s name","rsvp.childAge":"Child’s age","rsvp.childDietary":"Dietary requirements","rsvp.shuttleQuestion":"AIRPORT/ STATION PICKUP","rsvp.shuttleYes":"YES","rsvp.shuttleNo":"NO","rsvp.activityQuestion":"Will you be joining the guest activity (sunset boat tour of Lake Como)?","rsvp.message":"A message for the couple","rsvp.messagePlaceholder":"We are delighted to hear from you!","rsvp.sending":"Sending…","rsvp.send":"Submit Response","rsvp.error":"We were unable to record your response. Kindly try again.","confirm.thankYou":"With Gratitude","confirm.cantMake":"We are sorry to learn that you are unable to join us. You will be in our thoughts on the day.","confirm.thankResponse":"Thank you for your gracious response.","confirm.excited":"We are delighted that you will be celebrating with us.","confirm.thankPart":"Thank you for being part of our story.","confirm.lookForward":"We look forward to welcoming you on:","confirm.addCalendar":"Add to Calendar","confirm.viewMap":"View on Map","confirm.plansChange":"Should your circumstances change, we would be most grateful if you could notify us at your earliest convenience.","footer.madeBy":"Made with love by"},uL={en:lw,de:lw},Zk=m.createContext(void 0);function dL({children:e}){const[t,n]=m.useState("en"),r=s=>uL[t][s]||s;return d.jsx(Zk.Provider,{value:{language:t,setLanguage:n,t:r},children:e})}function Oi(){const e=m.useContext(Zk);if(!e)throw new Error("useLanguage must be used within a LanguageProvider");return e}const fL=1,hL="adb06599-e8d7-40d0-948f-428a5c58000b",pL="3f9d9875-eabc-44df-87dc-3ba667b34959",mL="/assets/wedding/mediterranean_villa_floral_arch.png?v=15",gL="a/v1/3f9d9875-eabc-44df-87dc-3ba667b34959/adb06599-e8d7-40d0-948f-428a5c58000b/bellagio-2-final.jpg",yL="bellagio-2-final.jpg",vL=506655,wL="image/jpeg",xL="2026-08-01T21:20:15Z",Qk={version:fL,asset_id:hL,project_id:pL,url:mL,r2_key:gL,original_filename:yL,size:vL,content_type:wL,created_at:xL};function bL({onVideoEnded:e,opening:t}) {
   const videoRef = m.useRef(null);
+  const startedRef = m.useRef(!1);
+  const endedRef = m.useRef(!1);
+  const onEndedPropRef = m.useRef(e);
   const [videoDone, setVideoDone] = m.useState(!1);
 
-  const markDone = m.useCallback(() => {
-    setVideoDone(!0);
-    e && e();
+  m.useEffect(() => {
+    onEndedPropRef.current = e;
   }, [e]);
 
+  const markDone = m.useCallback(() => {
+    if (endedRef.current) return;
+    endedRef.current = !0;
+    const v = videoRef.current;
+    if (v && !v.paused) {
+      try { v.pause(); } catch {}
+    }
+    setVideoDone(!0);
+    onEndedPropRef.current && onEndedPropRef.current();
+  }, []);
+
   m.useEffect(() => {
-    if (!t) return;
+    if (!t || startedRef.current) return;
+    startedRef.current = !0;
     const v = videoRef.current;
     if (!v) { markDone(); return; }
-    v.currentTime = 0;
+    try { v.currentTime = 0; } catch {}
     const p = v.play();
     if (p && typeof p.catch === "function") {
       p.catch(() => { markDone(); });
     }
   }, [t, markDone]);
+
+  const handleTimeUpdate = () => {
+    const v = videoRef.current;
+    if (!v || endedRef.current) return;
+    if (v.duration > 0 && v.currentTime >= v.duration - 0.15) {
+      markDone();
+    }
+  };
 
   return d.jsxs("section", {
     className: "ss-opening relative w-full min-h-screen overflow-hidden bg-[#fcfbf9]",
@@ -249,6 +271,7 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
         muted: !0,
         playsInline: !0,
         preload: "auto",
+        onTimeUpdate: handleTimeUpdate,
         onEnded: markDone,
         onError: markDone,
         className: "absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
@@ -1194,10 +1217,6 @@ function VenueSection() {
               d.jsxs("div", { className: "venue-date-block", children: [
                 d.jsx("p", { children: "6TH & 7TH MARCH 2027" }),
                 d.jsx("p", { children: "Bhilwara, Rajasthan" }),
-                d.jsx("p", { className: "venue-hashtag", children: "Soumya & Aayush" })
-              ] }),
-              d.jsxs("div", { className: "venue-actions", children: [
-                d.jsx(ScratchMapReveal, { mapsUrl }),
                 d.jsxs("div", { className: "venue-managed", children: [
                   d.jsx("span", { children: "With Best Compliments · Chhajed Family" })
                 ] })
