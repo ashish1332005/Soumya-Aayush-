@@ -1807,21 +1807,22 @@
         text-shadow: 0 1px 3px rgba(255, 255, 255, 0.98), 0 0 10px rgba(255, 255, 255, 0.95) !important;
       }
 
-      /* Pillar section: white bg + larger pillars flush at top edge (no overlap onto Hero) */
+      /* Pillar section: white bg + larger pillars touching the top hero section */
       #hashtag-section {
         background-color: #fcfbf9 !important;
-        overflow: hidden !important;
+        overflow-x: clip !important;
+        overflow-y: visible !important;
         padding-top: clamp(48px, 8vw, 84px) !important;
         padding-bottom: clamp(48px, 8vw, 84px) !important;
       }
       #hashtag-section .hashtag-pillar {
         position: absolute;
-        top: 0;
+        top: -22px;
         bottom: 0;
-        height: 100%;
+        height: calc(100% + 22px);
         width: clamp(92px, 27vw, 240px);
         object-fit: cover;
-        z-index: 1;
+        z-index: 25;
         opacity: 0.98;
       }
       #hashtag-section .hashtag-pillar-left {
@@ -1839,8 +1840,8 @@
       }
       @media (max-width: 480px) {
         #hashtag-section .hashtag-pillar {
-          top: 0;
-          height: 100%;
+          top: -16px;
+          height: calc(100% + 16px);
           width: clamp(82px, 25vw, 112px);
         }
         #hashtag-section .hashtag-center-copy {
@@ -1858,11 +1859,12 @@
         }
       }
 
-      /* Invitation / Family section: clean floral garland (no curtains, no card box) */
-      #invitation.invitation-floral-section {
+      /* Invitation / Family section: full-bleed seamless bg (no card box) + gently swaying curtains */
+      #invitation.invitation-curtain-section {
         position: relative !important;
         background-color: #fcfbf9 !important;
-        padding: clamp(24px, 5vw, 56px) 20px clamp(40px, 7vw, 72px) !important;
+        padding: 0 !important;
+        min-height: clamp(680px, 145vw, 900px) !important;
       }
       #invitation .invitation-card {
         position: relative !important;
@@ -1872,23 +1874,70 @@
         border: none !important;
         border-radius: 0 !important;
         box-shadow: none !important;
-        padding: 0 !important;
-        min-height: 0 !important;
+        padding: clamp(150px, 34vw, 230px) 16px clamp(52px, 9vw, 80px) !important;
+        min-height: clamp(680px, 145vw, 900px) !important;
         max-width: 100% !important;
       }
       #invitation .invitation-card > * {
-        max-width: min(92vw, 520px) !important;
+        max-width: min(64vw, 460px) !important;
         margin-inline: auto !important;
         text-align: center !important;
         position: relative;
         z-index: 20 !important;
       }
-      #invitation .invitation-floral-garland {
-        width: min(100%, 480px) !important;
-        max-width: min(100%, 480px) !important;
+      #invitation .invitation-curtain-top {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        max-width: none !important;
         height: auto !important;
-        margin: 0 auto 14px !important;
-        display: block;
+        max-height: clamp(195px, 46vw, 310px) !important;
+        object-fit: cover !important;
+        object-position: top center !important;
+        pointer-events: none !important;
+        user-select: none !important;
+        z-index: 10 !important;
+        margin: 0 !important;
+        transform-origin: top center;
+        animation: ss-curtain-sway-top 7.5s ease-in-out infinite;
+      }
+      #invitation .invitation-curtain-left,
+      #invitation .invitation-curtain-right {
+        position: absolute !important;
+        top: 0 !important;
+        bottom: 0 !important;
+        height: 100% !important;
+        width: clamp(76px, 22vw, 220px) !important;
+        max-width: none !important;
+        object-fit: fill !important;
+        pointer-events: none !important;
+        user-select: none !important;
+        z-index: 11 !important;
+        margin: 0 !important;
+      }
+      #invitation .invitation-curtain-left {
+        left: 0 !important;
+        transform-origin: top left;
+        animation: ss-curtain-sway-left 6.8s ease-in-out infinite;
+      }
+      #invitation .invitation-curtain-right {
+        right: 0 !important;
+        transform-origin: top right;
+        animation: ss-curtain-sway-right 6.8s ease-in-out infinite;
+      }
+      @keyframes ss-curtain-sway-left {
+        0%, 100% { transform: skewX(0deg) translateX(0px) scaleX(1); }
+        50% { transform: skewX(-1.8deg) translateX(5px) scaleX(1.03); }
+      }
+      @keyframes ss-curtain-sway-right {
+        0%, 100% { transform: skewX(0deg) translateX(0px) scaleX(1); }
+        50% { transform: skewX(1.8deg) translateX(-5px) scaleX(1.03); }
+      }
+      @keyframes ss-curtain-sway-top {
+        0%, 100% { transform: translateY(0px) scaleY(1); }
+        50% { transform: translateY(3px) scaleY(1.02); }
       }
       #invitation .invitation-host-name {
         width: 100% !important;
@@ -2332,6 +2381,25 @@
       .rsvp-only-item:hover { color: #9a5260; }
       .rsvp-only-name { font-size: 20px; font-weight: 500; text-align: left; }
       .rsvp-only-phone { font-size: 19px; font-weight: 600; color: #9a5260; white-space: nowrap; font-variant-numeric: lining-nums; }
+      .hero-countdown-row.hero-countdown-clean {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+        padding: 4px 0 !important;
+      }
+      #invitation.invitation-clean-section {
+        background-color: #fcfbf9 !important;
+        padding: clamp(44px, 7vw, 76px) 20px !important;
+        min-height: auto !important;
+      }
+      #invitation.invitation-clean-section .invitation-card {
+        padding: 0 !important;
+        min-height: auto !important;
+      }
+      #invitation.invitation-clean-section .invitation-card > * {
+        max-width: min(92vw, 560px) !important;
+      }
     </style>
   </head>
   <body>
