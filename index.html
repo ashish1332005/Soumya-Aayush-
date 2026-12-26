@@ -2558,10 +2558,106 @@
         font-size: 19px !important;
         color: #4d3a37 !important;
       }
+      /* Unified warm pastel peach/cream background (#f8efe3) across the entire site */
+      body,
+      main.bg-background,
+      #venue,
+      #rsvp,
+      #travel-guide.travel-guide-section,
+      .site-credit-footer,
+      .couple-pic-section,
+      .couple-pic-section .fr,
+      #itinerary.claude-prog-section,
+      #invitation.invitation-clean-section {
+        background-color: #f8efe3 !important;
+      }
+      .claude-rail .hl {
+        fill: #f8efe3 !important;
+      }
+
+      /* 1st Section Hero: Pastel watercolor sky + swaying corner flowers + airy logo & countdown */
+      .hero-pastel-section {
+        background-color: #f8efe3 !important;
+        padding: clamp(44px, 7svh, 88px) 20px clamp(88px, 13svh, 128px) !important;
+      }
+      .hero-pastel-sky {
+        position: absolute;
+        inset: 0 0 auto;
+        width: 100%;
+        height: 78svh;
+        opacity: 0.85;
+        object-fit: cover;
+        object-position: 50% 0;
+        max-width: none;
+        z-index: 1;
+      }
+      .hero-leaf {
+        position: absolute;
+        top: -12px;
+        left: -12px;
+        width: clamp(150px, 42vw, 390px);
+        pointer-events: none;
+        z-index: 5;
+      }
+      .hero-leaf.hero-leaf-right {
+        left: auto;
+        right: -12px;
+        transform: scaleX(-1);
+      }
+      .hero-leaf img {
+        width: 100%;
+        height: auto;
+        transform-origin: 0 0;
+        animation: inv-leaf-sway 8s ease-in-out infinite alternate;
+      }
+      .hero-leaf.hero-leaf-right img { animation-duration: 10s; }
+      .hero-cd-wrap {
+        margin-top: 18px !important;
+      }
+      .hero-cd-wrap b {
+        font-size: clamp(34px, 9.5vw, 50px) !important;
+      }
+      .hero-cd-wrap span {
+        font-size: 15px !important;
+      }
+
+      /* Page 2 Invitation: subtle Shree Mahaveeray Namah, slightly smaller couple names, 1-line parentage */
+      #invitation .invitation-shree-small {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 16px !important;
+        font-style: italic !important;
+        color: #79605b !important;
+        letter-spacing: 0.03em;
+      }
+      #invitation .invitation-couple-name {
+        font-family: 'Pinyon Script', cursive !important;
+        font-size: clamp(46px, 13.5vw, 76px) !important;
+        font-weight: 400 !important;
+        line-height: 1.0 !important;
+        color: #9a5260 !important;
+        padding: 0.04em 0 0.1em !important;
+      }
+      #invitation .invitation-parentage {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: clamp(14px, 3.8vw, 19px) !important;
+        white-space: nowrap !important;
+        max-width: 100% !important;
+        color: #4d3a37 !important;
+      }
+
+      /* RSVP Heading: clean normal serif in rose-red (not bold black cursive) */
+      #rsvp .rsvp-clean-heading {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: clamp(32px, 8vw, 42px) !important;
+        font-weight: 500 !important;
+        letter-spacing: 0.14em !important;
+        color: #9a5260 !important;
+        line-height: 1.15 !important;
+      }
     </style>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=191"></script>
+    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=192"></script>
   </body>
 </html>
