@@ -286,46 +286,69 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
       }),
       d.jsx("div", { className: "ss-opening-wash", "aria-hidden": !0 }),
       d.jsxs(he.div, {
-        initial: {opacity: 0, scale: 0.94, y: 16},
-        animate: videoDone ? {opacity: 1, scale: 1, y: 0} : {opacity: 0, scale: 0.94, y: 16},
-        transition: {duration: 1.05, ease: "easeOut"},
+        initial: {opacity: 0, scale: 0.96, y: 16},
+        animate: videoDone ? {opacity: 1, scale: 1, y: 0} : {opacity: 0, scale: 0.96, y: 16},
+        transition: {duration: 1.0, ease: "easeOut"},
         className: "hero-center-stack absolute inset-x-0 z-20 flex flex-col items-center text-center px-4 pointer-events-none",
-        style: { top: "17%", left: 0, right: 0, marginLeft: "auto", marginRight: "auto", width: "100%", maxWidth: "400px", visibility: videoDone ? "visible" : "hidden" },
+        style: { top: "13%", left: 0, right: 0, marginLeft: "auto", marginRight: "auto", width: "100%", visibility: videoDone ? "visible" : "hidden" },
         children: [
-          d.jsx(he.img, {
-            src: "/assets/wedding/as_monogram_transparent.png",
-            alt: "Aayush and Soumya monogram",
-            initial: {opacity: 0, scale: 0.8},
-            animate: videoDone ? {opacity: 1, scale: 1, y: [0, -5, 0]} : {opacity: 0, scale: 0.8},
-            transition: {opacity: {duration: 0.9}, scale: {duration: 0.9, ease: "easeOut"}, y: {duration: 4.5, repeat: 1/0, ease: "easeInOut", delay: 0.9}},
-            className: "hero-big-logo object-contain drop-shadow-[0_4px_12px_rgba(255,255,255,0.95)]"
-          }),
           d.jsxs("div", {
-            className: "space-y-0.5 mt-1",
+            className: "flex flex-col items-center gap-0.5 mb-1",
             children: [
-              d.jsx("h1", { className: "hero-couple-name", children: "Soumya" }),
-              d.jsxs("div", { className: "flex items-center justify-center gap-3 text-[#7a5c32] my-0.5", children: [
-                d.jsx("span", {className: "w-7 sm:w-10 h-px bg-[#8b6534]/50"}),
-                d.jsx("span", {className: "hero-with-word italic", children: "with"}),
-                d.jsx("span", {className: "w-7 sm:w-10 h-px bg-[#8b6534]/50"})
-              ]}),
-              d.jsx("h2", { className: "hero-couple-name", children: "Aayush" })
+              d.jsxs("svg", {
+                viewBox: "0 0 80 80",
+                className: "w-9 h-9 text-[#b98a50]",
+                fill: "none",
+                "aria-label": "Jain Symbol",
+                children: [
+                  d.jsx("path", { d: "M40 8 L58 24 L50 42 L58 64 L40 72 L22 64 L30 42 L22 24 Z", stroke: "currentColor", strokeWidth: "1.8", fill: "rgba(185,138,80,0.08)" }),
+                  d.jsx("path", { d: "M28 19 Q40 27 52 19", stroke: "currentColor", strokeWidth: "1.8", strokeLinecap: "round" }),
+                  d.jsx("circle", { cx: "40", cy: "15.5", r: "2", fill: "currentColor" }),
+                  d.jsx("circle", { cx: "35", cy: "25", r: "1.3", fill: "currentColor" }),
+                  d.jsx("circle", { cx: "40", cy: "25", r: "1.3", fill: "currentColor" }),
+                  d.jsx("circle", { cx: "45", cy: "25", r: "1.3", fill: "currentColor" }),
+                  d.jsx("path", { d: "M40 31 V43 M34 37 H46 M40 31 H45 M40 43 H35 M34 37 V32 M46 37 V42", stroke: "currentColor", strokeWidth: "1.6", strokeLinecap: "round" }),
+                  d.jsx("circle", { cx: "40", cy: "56", r: "7.5", stroke: "currentColor", strokeWidth: "1.5" }),
+                  d.jsx("circle", { cx: "40", cy: "56", r: "2", fill: "currentColor" }),
+                  d.jsx("path", { d: "M40 48.5 V63.5 M32.5 56 H47.5", stroke: "currentColor", strokeWidth: "1.2" })
+                ]
+              }),
+              d.jsx("p", { className: "hero-shree-line", children: "Shree Mahaveeray Namah" })
+            ]
+          }),
+          d.jsxs("h1", {
+            className: "claude-hero-logo" + (videoDone ? "" : " pre"),
+            "aria-label": "Aayush & Soumya",
+            children: [
+              d.jsx("img", { className: "w", src: "/wreath.webp", alt: "" }),
+              d.jsx("img", { className: "s", src: "/scene.webp", alt: "" }),
+              d.jsx("img", { className: "b", src: "/band.webp", alt: "" }),
+              d.jsx("span", { className: "fw", children: d.jsx("span", { className: "foil", style: { position: "absolute", inset: 0 } }) }),
+              d.jsxs("span", {
+                className: "sp",
+                "aria-hidden": !0,
+                children: [
+                  d.jsx("i", { style: { left: "52%", top: "26%" } }),
+                  d.jsx("i", { style: { left: "69%", top: "41%", animationDelay: "1.3s" } }),
+                  d.jsx("i", { style: { left: "37%", top: "58%", animationDelay: "2.2s" } })
+                ]
+              })
             ]
           }),
           d.jsxs("div", {
-            className: "hero-date-venue mt-2.5 space-y-0.5",
+            className: "hero-date-venue mt-2 space-y-0.5",
             children: [
               d.jsx("p", { className: "hero-date-line", children: "6th & 7th March 2027" }),
               d.jsx("p", { className: "hero-venue-line", children: "The Imperial Prime, Bhilwara" })
             ]
           }),
           d.jsxs("div", {
-            className: "hero-countdown-row mt-3",
+            className: "hero-countdown-row mt-2.5",
             children: [
-              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: cd.days }), d.jsx("span", { className: "hero-cd-lbl", children: "Days" })] }),
-              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: cd.hours }), d.jsx("span", { className: "hero-cd-lbl", children: "Hours" })] }),
-              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: cd.minutes }), d.jsx("span", { className: "hero-cd-lbl", children: "Mins" })] }),
-              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: cd.seconds }), d.jsx("span", { className: "hero-cd-lbl", children: "Secs" })] })
+              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: String(cd.days).padStart(2, "0") }), d.jsx("span", { className: "hero-cd-lbl", children: "days" })] }),
+              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: String(cd.hours).padStart(2, "0") }), d.jsx("span", { className: "hero-cd-lbl", children: "hours" })] }),
+              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: String(cd.minutes).padStart(2, "0") }), d.jsx("span", { className: "hero-cd-lbl", children: "minutes" })] }),
+              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: String(cd.seconds).padStart(2, "0") }), d.jsx("span", { className: "hero-cd-lbl", children: "seconds" })] })
             ]
           })
         ]
@@ -694,23 +717,7 @@ function bV(){
             ]
           }),
 
-          /* Venue */
-          d.jsxs("div", {
-            className: "relative z-20 pt-2 border-t border-[#c5a059]/40 space-y-0.5 pb-1 invitation-venue",
-            children: [
-              d.jsx("p", {
-                className: "text-[10px] sm:text-xs md:text-sm tracking-[0.12em] uppercase text-[#fff8ec] font-medium invitation-venue-title",
-                style: {fontFamily: "'Cinzel', 'Playfair Display', serif"},
-                children: "AT THE IMPERIAL PRIME"
-              }),
-              d.jsx("p", {
-                className: "text-[9px] sm:text-[10px] tracking-[0.1em] uppercase text-[#f5e7c7] font-medium invitation-venue-location",
-                style: {fontFamily: "'Cinzel', 'Montserrat', sans-serif"},
-                children: "Bhilwara"
-              }),
-              d.jsx("p", { className: "text-[9px] sm:text-[10px] text-[#f5e7c7] font-medium invitation-parentage", children: "6th & 7th March 2027" })
-            ]
-          })
+          null
         ]
       })
     })
@@ -721,74 +728,121 @@ function bV(){
 const tV=1,nV="14c85bd5-d8fd-4897-b67a-eef5d9d15427",rV="3f9d9875-eabc-44df-87dc-3ba667b34959",sV="/__l5e/assets-v1/14c85bd5-d8fd-4897-b67a-eef5d9d15427/villa-illustration.png",iV="a/v1/3f9d9875-eabc-44df-87dc-3ba667b34959/14c85bd5-d8fd-4897-b67a-eef5d9d15427/villa-illustration.png",oV="villa-illustration.png",aV=860273,lV="image/png",cV="2026-08-01T20:47:38Z",IC={version:tV,asset_id:nV,project_id:rV,url:sV,r2_key:iV,original_filename:oV,size:aV,content_type:lV,created_at:cV},uV=1,dV="59745157-22d7-443c-8b72-353ad416e54c",fV="3f9d9875-eabc-44df-87dc-3ba667b34959",hV="/__l5e/assets-v1/59745157-22d7-443c-8b72-353ad416e54c/key-tassel.png",pV="a/v1/3f9d9875-eabc-44df-87dc-3ba667b34959/59745157-22d7-443c-8b72-353ad416e54c/key-tassel.png",mV="key-tassel.png",gV=148226,yV="image/webp",vV="2026-08-01T21:56:41Z",DC={version:uV,asset_id:dV,project_id:fV,url:hV,r2_key:pV,original_filename:mV,size:gV,content_type:yV,created_at:vV},Cx=[IC.url],wV=["w-72 md:w-[26rem]"],xV="https://www.google.com/maps/search/?api=1&query=The+Imperial+Prime,+Bhilwara,+Rajasthan";
 const _V=1,SV="ac682b5b-4d77-408f-b7c9-227bee99656b",kV="3f9d9875-eabc-44df-87dc-3ba667b34959",EV="/__l5e/assets-v1/ac682b5b-4d77-408f-b7c9-227bee99656b/dress-code-embroidery-2.png",CV="a/v1/3f9d9875-eabc-44df-87dc-3ba667b34959/ac682b5b-4d77-408f-b7c9-227bee99656b/dress-code-embroidery-2.png",TV="dress-code-embroidery-2.png",RV=127586,PV="image/webp",NV="2026-08-01T21:36:04Z",MC={version:_V,asset_id:SV,project_id:kV,url:EV,r2_key:CV,original_filename:TV,size:RV,content_type:PV,created_at:NV};
 
-function jV(){
-  const days = [
-    {
-      image: "/assets/Elegant%20Beige%20Embroidered%20Wedding%20Stationery.png",
-      alt: "Elegant beige embroidered wedding stationery for 6 March",
-      month: "March", day: "6", weekday: "Saturday",
-      events: [
-        { title: "Morning Blessings", note: "Hathdan – 7:00 AM", time: "Kalash – 8:30 AM", place: "Breakfast – 8:30 AM onwards" },
-        { title: "Haldi & Carnival Bloom", note: "10:30 AM onwards · Followed by Lunch", time: "A bright afternoon of haldi, laughter & cheer" },
-        { title: "Surmayi Sham", note: "Ring Ceremony & Sangeet", time: "Dinner – 7:00 PM\nonwards" }
-      ]
-    },
-    {
-      image: "/assets/Elegant%20Beige%20Embroidered%20Invitation%20Frame.png",
-      alt: "Elegant beige embroidered invitation frame for 7 March",
-      month: "March", day: "7", weekday: "Sunday",
-      events: [
-        { title: "Sacred Vows", note: "Breakfast – 8:00 AM", time: "Baraat Swagat & Toran – 10:30 AM", place: "Varmala, Pheras & Shubh Milan" },
-        { title: "Sajjangot (Lunch)", time: "12:00 PM onwards" },
-        { title: "Reception", note: "7:00 PM onwards", time: "Promises true, as one not two." }
-      ]
-    }
-  ];
-
-  return d.jsx("section", {
-    id: "itinerary",
-    className: "event-nook-section",
-    children: d.jsx("div", {
-      className: "event-nook-stack",
-      children: days.map((day, dayIndex) => d.jsxs("div", {
-        className: dayIndex === 1 ? "event-nook-card event-nook-card-day-two" : "event-nook-card",
+function CouplePhotoSection() {
+  return d.jsxs("section", {
+    className: "couple-pic-section",
+    children: [
+      d.jsxs("div", {
+        className: "arch",
         children: [
-          d.jsx("img", {
-            src: day.image,
-            alt: day.alt,
-            className: "event-nook-image",
-            draggable: !1
-          }),
-          d.jsx("div", {
-            className: "event-nook-copy",
+          d.jsxs("div", {
+            className: "fr",
             children: [
-              d.jsxs("p", { className: "event-nook-date", children: [
-                d.jsx("span", { className: "event-nook-date-month", children: day.month }),
-                d.jsx("span", { className: "event-nook-date-separator", "aria-hidden": !0, children: "|" }),
-                d.jsx("strong", { className: "event-nook-date-day", children: day.day }),
-                d.jsx("span", { className: "event-nook-date-separator", "aria-hidden": !0, children: "|" }),
-                d.jsx("span", { className: "event-nook-date-weekday", children: day.weekday })
-              ] }),
-              ...day.events.map((event, eventIndex) => d.jsxs("article", {
-                className: "event-nook-item event-nook-item-" + eventIndex + (event.title === "Shaam Shandaar" ? " event-nook-shaam" : ""),
-                children: [
-                  d.jsx("h2", { children: event.title }),
-                  event.note && d.jsx("p", { className: "event-nook-note", children: event.note }),
-                  d.jsx("p", { className: "event-nook-time", children: event.time }),
-                  event.secondaryTitle && d.jsx("h3", { className: "event-nook-secondary-title", children: event.secondaryTitle }),
-                  event.place && d.jsx("p", {
-                    className: "event-nook-place",
-                    children: event.place === "(Starting from Ganesh Mandir)"
-                      ? d.jsxs(d.Fragment, { children: ["(Starting from", d.jsx("br", {}), "Ganesh Mandir)"] })
-                      : event.place
-                  })
-                ]
-              }, "event-" + dayIndex + "-" + eventIndex))
+              d.jsx("img", { src: "/couple.jpg", alt: "Aayush and Soumya smiling together on a sailboat" }),
+              d.jsx("svg", { className: "gull", viewBox: "0 0 30 12", fill: "none", stroke: "#fffaf2", strokeWidth: "1.8", strokeLinecap: "round", children: d.jsx("path", { d: "M1 3c5-3 10 0 14 7 4-7 9-10 14-7" }) }),
+              d.jsx("svg", { className: "gull g2", viewBox: "0 0 30 12", fill: "none", stroke: "#fffaf2", strokeWidth: "2.2", strokeLinecap: "round", children: d.jsx("path", { d: "M1 3c5-3 10 0 14 7 4-7 9-10 14-7" }) }),
+              d.jsx("svg", { className: "wv k", viewBox: "0 0 800 60", preserveAspectRatio: "none", children: d.jsx("path", { fill: "#9fc0dc", d: "M0 22q50-22 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V60H0z" }) }),
+              d.jsxs("svg", { className: "wv", viewBox: "0 0 800 60", preserveAspectRatio: "none", children: [
+                d.jsx("path", { fill: "#d5e4f0", d: "M0 20q50-20 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V60H0z" }),
+                d.jsx("path", { fill: "#fcfbf9", d: "M0 34q50-20 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V60H0z" })
+              ] })
             ]
-          })
+          }),
+          d.jsx("img", { className: "cn", src: "/garland.webp", alt: "" })
         ]
-      }, "day-" + dayIndex))
-    })
+      }),
+      d.jsxs("p", {
+        className: "couple-pic-caption",
+        children: ["With loved ones near and promises true,", d.jsx("br", {}), "we begin a lifetime as one, not two."]
+      })
+    ]
+  });
+}
+
+function jV() {
+  const icons = {
+    kalash: '<path fill="#ecc98f" d="M20 40c-7 8-5 24 6 28h20c11-4 13-20 6-28z"/><path fill="#b7cba6" d="M22 34h28l2 6H20z"/><path fill="#b7cba6" d="M36 33c-3-9-12-13-20-11 2 7 10 12 20 11zM36 33c3-9 12-13 20-11-2 7-10 12-20 11zM36 32c-6-7-6-15 0-22 6 7 6 15 0 22z"/><path fill="#fff6e8" d="M36 14c-7 0-9 7-8 11 1 5 5 8 8 8s7-3 8-8c1-4-1-11-8-11z"/><path d="M32 18l4-6 4 6M17 52q19 8 38 0M29 50l7 10 7-10M27 68v3h18v-3"/>',
+    haldi: '<path fill="#f3cf7c" d="M10 44h52c0 14-10 23-26 23S10 58 10 44z"/><path fill="#f6e3b4" d="M10 44c3-5 14-8 26-8s23 3 26 8z"/><path d="M25 67v4h22v-4M16 53q20 7 40 0"/>' + [[24,25,10],[45,20,12]].map(([x,y,r])=>Array.from({length:9},(_,i)=>'<circle fill="#f7c98a" cx="'+(x+r*.68*Math.cos(i*.698))+'" cy="'+(y+r*.68*Math.sin(i*.698))+'" r="'+(r*.36)+'"/>').join('')+'<circle fill="#f3cf7c" cx="'+x+'" cy="'+y+'" r="'+(r*.5)+'"/><circle fill="#8a5f55" cx="'+x+'" cy="'+y+'" r="1.5"/>').join(''),
+    music: '<path fill="#efbf9b" d="M35 36c5 3 2 7 6 10 7 6 4 18-7 21-12 3-22-5-20-16 1-8 7-8 10-12 3-5 7-5 11-3z"/><circle fill="#fff6e8" cx="30" cy="51" r="5.5"/><path fill="#c9b5e0" d="M34 38L51 14l5 4-17 23z"/><path fill="#c9b5e0" d="M50 14l5-8 7 5-6 7z"/><path d="M22 57l7 6M31 50l21-32M11 27V14l10-3v13M11 18l10-3"/><circle fill="#8a5f55" cx="8.5" cy="27" r="2.8"/><circle fill="#8a5f55" cx="18.5" cy="24" r="2.8"/>',
+    mandap: '<path fill="#f2bfc4" d="M8 26Q36-4 64 26z"/><path fill="#f5d9b0" d="M8 26h56v5q-7 7-14 0-7 7-14 0-7 7-14 0-7 7-14 0z"/><path d="M36 11V5M12 34v34M17 34v34M55 34v34M60 34v34M6 68h60"/><path fill="#f2bfc4" d="M26 58h20l-3 10H29z"/><path fill="#f5d9b0" d="M36 58c-9-5-6-12 0-20 6 8 9 15 0 20z"/><path fill="#fff6e8" d="M36 57c-4-3-2-6 0-9 2 3 4 6 0 9z"/>',
+    lamp: '<path d="M36 4v10M36 24v10M14 38Q36 52 58 38M22 40Q36 14 50 40M14 38v-5M58 38v-5M36 45v-8"/><circle fill="#ecca8e" cx="36" cy="19" r="5"/>' + [14,36,58].map(x=>'<path fill="#bcd6ec" d="M'+(x-5)+' 33h10l-1.5-9h-7z"/><path fill="#ecca8e" d="M'+x+' 23c-4-3-2-6 0-9 2 3 4 6 0 9z"/>').join('') + [18,25,36,47,54].map((x,i)=>'<path d="M'+x+' '+[41,44,46,44,41][i]+'v'+[8,11,15,11,8][i]+'"/><path fill="#bcd6ec" d="M'+x+' '+[49,55,61,55,49][i]+'q5 6 0 9-5-3 0-9z"/>').join('')
+  };
+  const glows = { kalash: "#f6dcc0", haldi: "#fbe7b5", music: "#e0d3f0", mandap: "#f7d3d6", lamp: "#cfe2f2" };
+  const days = [
+    ["6", "Saturday", [
+      ["Shubh Aarambh", "kalash", "Blessings of God", "", [["Hathdan", "7:00 am", 0], ["Kalash", "8:30 am", 0], ["Breakfast", "8:30 am", 1]]],
+      ["Haldi in Bloom", "haldi", "Haldi & Carnival Bloom", "A bright colourful afternoon of haldi, laughter & memories we’ll hold dear.", [["Haldi & Carnival Bloom", "10:30 am", 1], ["Followed by Lunch", "1:00 pm", 1]]],
+      ["Surmayi Shaam", "music", "Ring Ceremony & Sangeet", "Dance, sing & celebrate love under the stars tonight.", [["Dinner", "7:00 pm", 1], ["Ring Ceremony & Sangeet", "8:00 pm", 1]]]
+    ]],
+    ["7", "Sunday", [
+      ["Sacred Vows", "mandap", "Wedding Ceremony", "", [["Breakfast", "8:00 am", 1], ["Baraat Swagat & Toran", "10:30 am", 0], ["Varmala & Pheras", "11:00 am", 1]]],
+      ["Shubh Milan", "lamp", "Sajjangot & Reception", "", [["Sajjangot (Lunch)", "12:00 pm", 1], ["Reception", "7:00 pm", 1]]]
+    ]]
+  ];
+  const ringSvg = '<svg viewBox="0 0 24 34" aria-hidden="true"><defs><linearGradient id="auRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9cf9d"/><stop offset=".5" stop-color="#b98a50"/><stop offset="1" stop-color="#dcbb84"/></linearGradient></defs><ellipse class="hl" cx="12" cy="18" rx="12" ry="16"/><circle cx="12" cy="21.5" r="8" fill="none" stroke="url(#auRing)" stroke-width="1.3"/><path d="M9.8 11.8L12 14.2l2.2-2.4" fill="none" stroke="#b98a50" stroke-width=".8" stroke-linecap="round"/><path fill="#f4f9fd" stroke="#9fb9cf" stroke-width=".5" stroke-linejoin="round" d="M8.2 8.6l1.7-2.3h4.2l1.7 2.3L12 13z"/><path fill="#d3e5f3" d="M10.4 8.6h3.2L12 13z"/><path fill="none" stroke="#9fb9cf" stroke-width=".4" d="M8.2 8.6h7.6"/></svg>';
+
+  return d.jsxs("section", {
+    id: "itinerary",
+    className: "claude-prog-section",
+    children: [
+      d.jsx("h2", { className: "claude-prog-title", children: "The Celebrations" }),
+      d.jsx("div", {
+        className: "claude-days",
+        children: days.map(([num, wk, evs], di) => d.jsxs("article", {
+          className: "claude-day",
+          children: [
+            d.jsx("div", { className: "claude-rail", dangerouslySetInnerHTML: { __html: ringSvg } }),
+            d.jsxs("div", {
+              className: "claude-dh",
+              children: [
+                d.jsx("b", { children: num }),
+                d.jsxs("span", { children: ["March", d.jsx("i", { children: wk })] })
+              ]
+            }),
+            evs.map(([title, ic, sub, desc, rows], ei) => d.jsxs("div", {
+              className: "claude-ev",
+              children: [
+                d.jsxs("div", {
+                  className: "claude-eh",
+                  children: [
+                    d.jsxs("h3", { children: [title, d.jsx("small", { children: sub })] }),
+                    d.jsx("svg", {
+                      viewBox: "-10 -10 94 96",
+                      fill: "none",
+                      stroke: "#8a5f55",
+                      strokeWidth: "1.1",
+                      strokeLinecap: "round",
+                      strokeLinejoin: "round",
+                      "aria-hidden": !0,
+                      dangerouslySetInnerHTML: { __html: '<defs><radialGradient id="cw' + ic + di + '"><stop offset=".35" stop-color="' + glows[ic] + '"/><stop offset="1" stop-color="' + glows[ic] + '" stop-opacity="0"/></radialGradient></defs><circle cx="37" cy="38" r="46" fill="url(#cw' + ic + di + ')" stroke="none"/>' + icons[ic] }
+                    })
+                  ]
+                }),
+                desc && d.jsx("p", { children: desc }),
+                d.jsx("dl", {
+                  children: rows.map(([lbl, tm, onw], ri) => d.jsxs("div", {
+                    children: [
+                      d.jsx("dt", { children: lbl }),
+                      d.jsxs("dd", { children: [tm, onw ? d.jsx("small", { children: " onwards" }) : null] })
+                    ]
+                  }, ri))
+                })
+              ]
+            }, ei))
+          ]
+        }, di))
+      }),
+      d.jsx("p", {
+        style: { marginTop: "48px" },
+        children: d.jsx("a", {
+          className: "claude-pill-btn",
+          target: "_blank",
+          rel: "noopener noreferrer",
+          href: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Soumya+%26+Aayush+Wedding&dates=20270306/20270308&location=The+Imperial+Prime,+Bhilwara,+Rajasthan",
+          children: "Add to Google Calendar"
+        })
+      })
+    ]
   });
 }
 function DressCodeSection(){
@@ -1242,14 +1296,14 @@ function VenueSection() {
       d.jsx(he.div, {
         initial: { opacity: 0, y: 20 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: !0 }, transition: { duration: 0.6 },
         className: "venue-section-heading mb-6 md:mb-8",
-        children: d.jsx("h2", { className: "venue-section-title", children: "THE DESTINATION" })
+        children: d.jsx("h2", { className: "venue-section-title", children: "The Destination" })
       }),
       d.jsxs(he.div, {
         initial: { opacity: 0, y: 30 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: !0 }, transition: { duration: 0.8 },
         className: "relative pt-12 sm:pt-16",
         children: [
           d.jsx("div", { className: "relative z-20 -mb-10 sm:-mb-14 px-2 sm:px-4 flex justify-center", children: d.jsx(he.img, {
-            src: "/assets/wedding/venue_pushkara_building.png", alt: "The Imperial Prime, Bhilwara",
+            src: "/venue.webp", alt: "The Imperial Prime, Bhilwara",
             className: "w-full max-w-[420px] sm:max-w-[460px] h-auto drop-shadow-[0_15px_25px_rgba(43,31,20,0.25)] select-none pointer-events-none",
             draggable: !1, animate: { y: [0, -6, 0, 4, 0], rotate: [0, 0.4, 0, -0.4, 0], scale: [1, 1.015, 1, 1.008, 1] },
             transition: { duration: 6, repeat: 1/0, ease: "easeInOut" }
@@ -1262,9 +1316,13 @@ function VenueSection() {
               d.jsxs("div", { className: "venue-date-block", children: [
                 d.jsx("p", { children: "6TH & 7TH MARCH 2027" }),
                 d.jsx("p", { children: "Bhilwara, Rajasthan" }),
-                d.jsxs("div", { className: "venue-managed", children: [
-                  d.jsx("span", { children: "With Best Compliments · Chhajed Family" })
-                ] })
+                d.jsx("div", { className: "pt-3", children: d.jsx("a", {
+                  href: mapsUrl,
+                  target: "_blank",
+                  rel: "noopener noreferrer",
+                  className: "claude-pill-btn",
+                  children: "Open in Google Maps"
+                }) })
               ] })
             ]
           })
@@ -1333,191 +1391,33 @@ ${v}`}class Xe extends Error{constructor({message:t,code:n,cause:r,name:s}){var 
     })
   });
 }
-function W8(){
-  const [attendance, setAttendance] = m.useState("YES, I’LL BE THERE");
-  const [fullName, setFullName] = m.useState("");
-  const [contact, setContact] = m.useState("");
-  const [pickup, setPickup] = m.useState("NO");
-  const [submitted, setSubmitted] = m.useState(false);
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    if (!fullName.trim()) {
-      alert("Please enter your Full Name");
-      return;
-    }
-    try {
-      const response = await fetch("/api/rsvp", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          fullName: fullName.trim(),
-          contact: contact.trim(),
-          attendance,
-          pickup
-        })
-      });
-      const result = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(result.error || "RSVP could not be sent. Please try again.");
-      setSubmitted(true);
-    } catch (error) {
-      alert(error.message || "RSVP could not be sent. Please try again.");
-    }
-  };
-
+function W8() {
   return d.jsx("section", {
     id: "rsvp",
-    className: "py-16 md:py-24 px-4 md:px-6 bg-[#faf6ee]",
+    className: "py-16 md:py-24 px-4 md:px-6 bg-[#fcfbf9]",
     children: d.jsx("div", {
-      className: "max-w-xl mx-auto",
+      className: "max-w-xl mx-auto text-center",
       children: d.jsxs(he.div, {
-        initial: {opacity: 0, y: 20},
-        whileInView: {opacity: 1, y: 0},
-        viewport: {once: !0},
-        transition: {duration: 0.6},
-        className: "bg-[#fffdf9] border-2 border-[#c5a059]/50 rounded-3xl p-6 md:p-10 shadow-xl text-center space-y-6",
+        initial: { opacity: 0, y: 20 },
+        whileInView: { opacity: 1, y: 0 },
+        viewport: { once: !0 },
+        transition: { duration: 0.6 },
+        className: "space-y-4",
         children: [
-          d.jsxs("div", {
-            className: "space-y-2",
-            children: [
-              d.jsx("p", {
-                className: "font-body text-xs md:text-sm uppercase tracking-[0.3em] text-[#8b6534] font-bold",
-                children: "KINDLY REPLY"
-              }),
-              d.jsx("h2", {
-                className: "text-4xl sm:text-5xl md:text-6xl text-[#3d2716] font-normal tracking-wide", style: {fontFamily: "'Cinzel', 'Playfair Display', serif"},
-                children: "RSVP"
-              }),
-              d.jsx("p", {
-                className: "font-serif text-sm md:text-base text-[#8b6534] font-semibold italic mt-2 tracking-wide",
-                children: "PLEASE NOTE THE INVITATION IS EXCLUSIVELY FOR YOU"
-              }),
-              d.jsxs("div", {
-                className: "rsvp-contacts-box pt-3 mt-3 border-t border-[#c5a059]/30 space-y-1.5",
-                children: [
-                  d.jsx("p", { className: "rsvp-contact-row", children: d.jsxs("a", { href: "tel:+919828542928", className: "rsvp-contact-link", children: ["Hemant Chhajed · ", d.jsx("strong", { children: "98285 42928" })] }) }),
-                  d.jsx("p", { className: "rsvp-contact-row", children: d.jsxs("a", { href: "tel:+919930524620", className: "rsvp-contact-link", children: ["Sanjeev Chhajed · ", d.jsx("strong", { children: "99305 24620" })] }) }),
-                  d.jsx("p", { className: "rsvp-contact-row", children: d.jsxs("a", { href: "tel:+918058792634", className: "rsvp-contact-link", children: ["Piyush Chhajed · ", d.jsx("strong", { children: "80587 92634" })] }) })
-                ]
-              })
-            ]
+          d.jsx("h2", {
+            style: { fontFamily: "'Pinyon Script', cursive", fontSize: "clamp(48px, 12vw, 68px)", fontWeight: 400, color: "#9a5260", lineHeight: 1.05 },
+            children: "RSVP"
           }),
-          submitted ? d.jsxs(he.div, {
-            initial: {opacity: 0, scale: 0.95},
-            animate: {opacity: 1, scale: 1},
-            className: "py-8 space-y-3 bg-[#f5ecda]/60 rounded-2xl border border-[#c5a059]/40 p-6",
+          d.jsx("p", {
+            style: { fontFamily: "'EB Garamond', Georgia, serif", fontSize: "20px", fontStyle: "italic", color: "#79605b" },
+            children: "Please note the invitation is exclusively for you"
+          }),
+          d.jsxs("div", {
+            className: "rsvp-only-list",
             children: [
-              d.jsx("h3", {className: "font-display text-2xl text-[#3d2716] font-bold", children: "Thank You, " + fullName + "!"}),
-              d.jsx("p", {className: "font-body text-sm text-[#704f24]", children: "Your RSVP response has been recorded. We look forward to celebrating together!"})
-            ]
-          }) : d.jsxs("form", {
-            onSubmit: handleSubmit,
-            className: "space-y-6 text-left pt-2",
-            children: [
-              d.jsxs("div", {
-                className: "space-y-3",
-                children: [
-                  d.jsx("label", {
-                    className: "block font-body text-sm font-bold uppercase tracking-wider text-[#3d2716]",
-                    children: "WILL YOU ATTEND?"
-                  }),
-                  d.jsxs("div", {
-                    className: "grid grid-cols-1 gap-2.5",
-                    children: [
-                      ["YES, I’LL BE THERE", "YES, I’LL BE THERE"],
-                      ["Sorry, I can’t make it", "Sorry, I can’t make it"],
-                      ["NOT SURE, 50-50", "NOT SURE, 50-50"]
-                    ].map(([val, label]) => d.jsxs("label", {
-                      key: val,
-                      className: `flex items-center gap-3 p-3.5 rounded-2xl border cursor-pointer transition-all ${attendance === val ? 'bg-[#f4ebd8] border-[#8b6534] text-[#3d2716] font-bold shadow-sm' : 'bg-white border-[#c5a059]/30 text-[#523d29] hover:bg-[#faf6ee]'}`,
-                      children: [
-                        d.jsx("input", {
-                          type: "radio",
-                          name: "attendance",
-                          value: val,
-                          checked: attendance === val,
-                          onChange: () => setAttendance(val),
-                          className: "accent-[#8b6534] w-4 h-4 cursor-pointer"
-                        }),
-                        d.jsx("span", {className: "font-body text-sm", children: label})
-                      ]
-                    }))
-                  })
-                ]
-              }),
-              d.jsxs("div", {
-                className: "space-y-2",
-                children: [
-                  d.jsx("label", {
-                    htmlFor: "fullName",
-                    className: "block font-body text-sm font-bold uppercase tracking-wider text-[#3d2716]",
-                    children: "FULL NAME *"
-                  }),
-                  d.jsx("input", {
-                    id: "fullName",
-                    type: "text",
-                    required: !0,
-                    value: fullName,
-                    onChange: e => setFullName(e.target.value),
-                    placeholder: "Enter your full name",
-                    className: "w-full px-4 py-3 rounded-xl border border-[#c5a059]/50 bg-white text-[#3d2716] font-body text-sm focus:outline-none focus:ring-2 focus:ring-[#8b6534]"
-                  })
-                ]
-              }),
-              d.jsxs("div", {
-                className: "space-y-2",
-                children: [
-                  d.jsx("label", {
-                    htmlFor: "contact",
-                    className: "block font-body text-sm font-bold uppercase tracking-wider text-[#3d2716]",
-                    children: "CONTACT *"
-                  }),
-                  d.jsx("input", {
-                    id: "contact",
-                    type: "tel",
-                    required: !0,
-                    value: contact,
-                    onChange: e => setContact(e.target.value),
-                    placeholder: "Enter your phone / WhatsApp number",
-                    className: "w-full px-4 py-3 rounded-xl border border-[#c5a059]/50 bg-white text-[#3d2716] font-body text-sm focus:outline-none focus:ring-2 focus:ring-[#8b6534]"
-                  })
-                ]
-              }),
-              d.jsxs("div", {
-                className: "space-y-3",
-                children: [
-                  d.jsx("label", {
-                    className: "block font-body text-sm font-bold uppercase tracking-wider text-[#3d2716]",
-                    children: "AIRPORT / STATION PICKUP"
-                  }),
-                  d.jsxs("div", {
-                    className: "grid grid-cols-2 gap-3",
-                    children: [
-                      ["YES", "YES"],
-                      ["NO", "NO"]
-                    ].map(([val, label]) => d.jsxs("label", {
-                      key: val,
-                      className: `flex items-center justify-center gap-2 p-3 rounded-xl border cursor-pointer transition-all ${pickup === val ? 'bg-[#f4ebd8] border-[#8b6534] text-[#3d2716] font-bold shadow-sm' : 'bg-white border-[#c5a059]/30 text-[#523d29] hover:bg-[#faf6ee]'}`,
-                      children: [
-                        d.jsx("input", {
-                          type: "radio",
-                          name: "pickup",
-                          value: val,
-                          checked: pickup === val,
-                          onChange: () => setPickup(val),
-                          className: "accent-[#8b6534] w-4 h-4 cursor-pointer"
-                        }),
-                        d.jsx("span", {className: "font-body text-sm", children: label})
-                      ]
-                    }))
-                  })
-                ]
-              }),
-              d.jsx("button", {
-                type: "submit",
-                className: "w-full py-4 rounded-full bg-gradient-to-r from-[#bfa268] via-[#8b6534] to-[#bfa268] text-[#ffffff] font-body text-sm uppercase tracking-[0.25em] font-bold shadow-lg hover:opacity-95 active:scale-[0.99] transition-all cursor-pointer",
-                children: "SEND RSVP CONFIRMATION"
-              })
+              d.jsxs("a", { className: "rsvp-only-item", href: "tel:+919828542928", children: [d.jsx("span", { className: "rsvp-only-name", children: "Hemant Chhajed" }), d.jsx("span", { className: "rsvp-only-phone", children: "98285 42928" })] }),
+              d.jsxs("a", { className: "rsvp-only-item", href: "tel:+919930524620", children: [d.jsx("span", { className: "rsvp-only-name", children: "Sanjeev Chhajed" }), d.jsx("span", { className: "rsvp-only-phone", children: "99305 24620" })] }),
+              d.jsxs("a", { className: "rsvp-only-item", href: "tel:+918058792634", children: [d.jsx("span", { className: "rsvp-only-name", children: "Piyush Chhajed" }), d.jsx("span", { className: "rsvp-only-phone", children: "80587 92634" })] })
             ]
           })
         ]
@@ -1600,7 +1500,7 @@ const Dr={couple_name_1:"Soumya",couple_name_2:"Aayush",hero_name_1:"Soumya",her
         className: "ss-site-butterfly"
       })
     ]
-  });},K8=()=>{const[e,t]=m.useState(!0),[n,r]=m.useState(!0),[s,i]=m.useState(!1),[hs,setHs]=m.useState(!1),{isMuted:o,isPlaying:a,toggleMute:l,startMusic:c}=jF();return m.useEffect(()=>(e?document.body.style.overflow="hidden":document.body.style.overflow="",()=>{document.body.style.overflow=""}),[e]),d.jsxs(d.Fragment,{children:[n&&d.jsx(wF,{onStartHero:()=>setHs(!0),onEnter:()=>{r(!1)},onStartMusic:c,onShowHeroText:()=>i(!0)}),d.jsx(ButterflyVoyager,{}),d.jsxs("main",{className:"bg-background text-foreground overflow-x-hidden",children:[d.jsx(bL,{name1:Dr.hero_name_1,name2:Dr.hero_name_2,date:Dr.wedding_date,showText:s,onVideoEnded:()=>t(!1),opening:hs||!n}),!1&&d.jsx(SectionHashtag,{targetDate:Dr.wedding_date}),d.jsx(bV,{}),d.jsx(jV,{}),!1&&d.jsx(DressCodeSection,{}),!1&&d.jsx(OurStorySection,{}),d.jsx(VenueSection,{}),d.jsx(TravelGuideSection,{}),d.jsx(W8,{}),d.jsx(H8,{name1:Dr.couple_name_1,name2:Dr.couple_name_2,date:Dr.wedding_date,date2:Dr.wedding_date_2}),d.jsx("footer",{className:"site-credit-footer",children:d.jsx("a",{href:"https://wa.me/919950501350",target:"_blank",rel:"noopener noreferrer",className:"site-credit-link",children:"Made With Love By Bee Creatives 9950501350"})})]}),a&&d.jsx(xF,{isMuted:o,onToggle:l})]})},uh="admin_session_token";function IT(){const[e,t]=m.useState(!1),[n,r]=m.useState(!0);return m.useEffect(()=>{const o=sessionStorage.getItem(uh);t(!!o),r(!1)},[]),{isAuthenticated:e,loading:n,login:async(o,a)=>{try{const{data:l,error:c}=await Yd.functions.invoke("admin-login",{body:{username:o,password:a}});return c?{success:!1,error:"Connection error"}:l.success&&l.token?(sessionStorage.setItem(uh,l.token),t(!0),{success:!0}):{success:!1,error:l.error||"Invalid credentials"}}catch{return{success:!1,error:"Connection error"}}},logout:()=>{sessionStorage.removeItem(uh),t(!1)}}}function G8(){const[e,t]=m.useState(""),[n,r]=m.useState(""),[s,i]=m.useState(!1),[o,a]=m.useState(!1),{isAuthenticated:l,login:c}=IT(),{toast:u}=Rd(),f=Vd();m.useEffect(()=>{l&&f("/admin/dashboard")},[l,f]);const h=async p=>{p.preventDefault(),a(!0);const b=await c(e,n);b.success?f("/admin/dashboard"):u({title:"Error",description:b.error||"Invalid credentials",variant:"destructive"}),a(!1)};return d.jsx("div",{className:"min-h-screen flex items-center justify-center bg-background p-6",children:d.jsxs(he.div,{initial:{opacity:0,y:20},animate:{opacity:1,y:0},className:"w-full max-w-md",children:[d.jsxs("div",{className:"text-center mb-8",children:[d.jsx("h1",{className:"font-display text-3xl mb-2",children:"Admin Dashboard"}),d.jsx("p",{className:"text-muted-foreground",children:"Manage your wedding invitation"})]}),d.jsxs("form",{onSubmit:h,className:"space-y-6 card-elegant",children:[d.jsxs("div",{children:[d.jsx(Ve,{htmlFor:"username",children:"Username"}),d.jsxs("div",{className:"relative mt-2",children:[d.jsx(C2,{className:"absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground"}),d.jsx(Kn,{id:"username",type:"text",required:!0,value:e,onChange:p=>t(p.target.value),className:"pl-10",placeholder:"Username",autoComplete:"username"})]})]}),d.jsxs("div",{children:[d.jsx(Ve,{htmlFor:"password",children:"Password"}),d.jsxs("div",{className:"relative mt-2",children:[d.jsx(w2,{className:"absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground"}),d.jsx(Kn,{id:"password",type:s?"text":"password",required:!0,value:n,onChange:p=>r(p.target.value),className:"pl-10 pr-10",placeholder:"Password",autoComplete:"current-password"}),d.jsx("button",{type:"button",onClick:()=>i(!s),className:"absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground",children:s?d.jsx(y2,{className:"w-4 h-4"}):d.jsx(IS,{className:"w-4 h-4"})})]})]}),d.jsx($t,{type:"submit",className:"w-full",disabled:o,children:o?"Verifying...":"Log in"})]})]})})}const du=m.forwardRef(({className:e,...t},n)=>d.jsx("div",{ref:n,className:pe("rounded-lg border bg-card text-card-foreground shadow-sm",e),...t}));du.displayName="Card";const _m=m.forwardRef(({className:e,...t},n)=>d.jsx("div",{ref:n,className:pe("flex flex-col space-y-1.5 p-6",e),...t}));_m.displayName="CardHeader";const Sm=m.forwardRef(({className:e,...t},n)=>d.jsx("h3",{ref:n,className:pe("text-2xl font-semibold leading-none tracking-tight",e),...t}));Sm.displayName="CardTitle";const q8=m.forwardRef(({className:e,...t},n)=>d.jsx("p",{ref:n,className:pe("text-sm text-muted-foreground",e),...t}));q8.displayName="CardDescription";const fu=m.forwardRef(({className:e,...t},n)=>d.jsx("div",{ref:n,className:pe("p-6 pt-0",e),...t}));fu.displayName="CardContent";const Y8=m.forwardRef(({className:e,...t},n)=>d.jsx("div",{ref:n,className:pe("flex items-center p-6 pt-0",e),...t}));Y8.displayName="CardFooter";const Z8=Ad("inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2",{variants:{variant:{default:"border-transparent bg-primary text-primary-foreground hover:bg-primary/80",secondary:"border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80",destructive:"border-transparent bg-destructive text-destructive-foreground hover:bg-destructive/80",outline:"text-foreground"}},defaultVariants:{variant:"default"}});function Qx({className:e,variant:t,...n}){return d.jsx("div",{className:pe(Z8({variant:t}),e),...n})}const DT=()=>sessionStorage.getItem("admin_session_token")||localStorage.getItem("admin_token")||sessionStorage.getItem("admin_token");function Q8(){return aM({queryKey:["admin-guests"],queryFn:async()=>{const e=DT();if(!e)throw new Error("Not authenticated");const{data:t,error:n}=await Yd.functions.invoke("admin-guests",{headers:{Authorization:`Bearer ${e}`}});if(n)throw n;if(t.error)throw new Error(t.error);return t.guests},retry:!1})}function X8(){const e=ty();return $k({mutationFn:async t=>{const n=DT();if(!n)throw new Error("Not authenticated");const{data:r,error:s}=await Yd.functions.invoke("admin-guests",{headers:{Authorization:`Bearer ${n}`},body:{action:"delete",id:t}});if(s)throw s;if(r.error)throw new Error(r.error);return r},onSuccess:()=>{e.invalidateQueries({queryKey:["admin-guests"]})}})}var dh="focusScope.autoFocusOnMount",fh="focusScope.autoFocusOnUnmount",Xx={bubbles:!1,cancelable:!0},J8="FocusScope",qy=m.forwardRef((e,t)=>{const{loop:n=!1,trapped:r=!1,onMountAutoFocus:s,onUnmountAutoFocus:i,...o}=e,[a,l]=m.useState(null),c=gn(s),u=gn(i),f=m.useRef(null),h=Ee(t,g=>l(g)),p=m.useRef({paused:!1,pause(){this.paused=!0},resume(){this.paused=!1}}).current;m.useEffect(()=>{if(r){let g=function(w){if(p.paused||!a)return;const _=w.target;a.contains(_)?f.current=_:Fr(f.current,{select:!0})},x=function(w){if(p.paused||!a)return;const _=w.relatedTarget;_!==null&&(a.contains(_)||Fr(f.current,{select:!0}))},v=function(w){if(document.activeElement===document.body)for(const S of w)S.removedNodes.length>0&&Fr(a)};document.addEventListener("focusin",g),document.addEventListener("focusout",x);const y=new MutationObserver(v);return a&&y.observe(a,{childList:!0,subtree:!0}),()=>{document.removeEventListener("focusin",g),document.removeEventListener("focusout",x),y.disconnect()}}},[r,a,p.paused]),m.useEffect(()=>{if(a){eb.add(p);const g=document.activeElement;if(!a.contains(g)){const v=new CustomEvent(dh,Xx);a.addEventListener(dh,c),a.dispatchEvent(v),v.defaultPrevented||(e9(i9(MT(a)),{select:!0}),document.activeElement===g&&Fr(a))}return()=>{a.removeEventListener(dh,c),setTimeout(()=>{const v=new CustomEvent(fh,Xx);a.addEventListener(fh,u),a.dispatchEvent(v),v.defaultPrevented||Fr(g??document.body,{select:!0}),a.removeEventListener(fh,u),eb.remove(p)},0)}}},[a,c,u,p]);const b=m.useCallback(g=>{if(!n&&!r||p.paused)return;const x=g.key==="Tab"&&!g.altKey&&!g.ctrlKey&&!g.metaKey,v=document.activeElement;if(x&&v){const y=g.currentTarget,[w,_]=t9(y);w&&_?!g.shiftKey&&v===_?(g.preventDefault(),n&&Fr(w,{select:!0})):g.shiftKey&&v===w&&(g.preventDefault(),n&&Fr(_,{select:!0})):v===y&&g.preventDefault()}},[n,r,p.paused]);return d.jsx(me.div,{tabIndex:-1,...o,ref:h,onKeyDown:b})});qy.displayName=J8;function e9(e,{select:t=!1}={}){const n=document.activeElement;for(const r of e)if(Fr(r,{select:t}),document.activeElement!==n)return}function t9(e){const t=MT(e),n=Jx(t,e),r=Jx(t.reverse(),e);return[n,r]}function MT(e){const t=[],n=document.createTreeWalker(e,NodeFilter.SHOW_ELEMENT,{acceptNode:r=>{const s=r.tagName==="INPUT"&&r.type==="hidden";return r.disabled||r.hidden||s?NodeFilter.FILTER_SKIP:r.tabIndex>=0?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP}});for(;n.nextNode();)t.push(n.currentNode);return t}function Jx(e,t){for(const n of e)if(!n9(n,{upTo:t}))return n}function n9(e,{upTo:t}){if(getComputedStyle(e).visibility==="hidden")return!0;for(;e;){if(t!==void 0&&e===t)return!1;if(getComputedStyle(e).display==="none")return!0;e=e.parentElement}return!1}function r9(e){return e instanceof HTMLInputElement&&"select"in e}function Fr(e,{select:t=!1}={}){if(e&&e.focus){const n=document.activeElement;e.focus({preventScroll:!0}),e!==n&&r9(e)&&t&&e.select()}}var eb=s9();function s9(){let e=[];return{add(t){const n=e[0];t!==n&&(n==null||n.pause()),e=tb(e,t),e.unshift(t)},remove(t){var n;e=tb(e,t),(n=e[0])==null||n.resume()}}}function tb(e,t){const n=[...e],r=n.indexOf(t);return r!==-1&&n.splice(r,1),n}function i9(e){return e.filter(t=>t.tagName!=="A")}var hh=0;function LT(){m.useEffect(()=>{const e=document.querySelectorAll("[data-radix-focus-guard]");return document.body.insertAdjacentElement("afterbegin",e[0]??nb()),document.body.insertAdjacentElement("beforeend",e[1]??nb()),hh++,()=>{hh===1&&document.querySelectorAll("[data-radix-focus-guard]").forEach(t=>t.remove()),hh--}},[])}function nb(){const e=document.createElement("span");return e.setAttribute("data-radix-focus-guard",""),e.tabIndex=0,e.style.outline="none",e.style.opacity="0",e.style.position="fixed",e.style.pointerEvents="none",e}var hu="right-scroll-bar-position",pu="width-before-scroll-bar",o9="with-scroll-bars-hidden",a9="--removed-body-scroll-bar-size";function ph(e,t){return typeof e=="function"?e(t):e&&(e.current=t),e}function l9(e,t){var n=m.useState(function(){return{value:e,callback:t,facade:{get current(){return n.value},set current(r){var s=n.value;s!==r&&(n.value=r,n.callback(r,s))}}}})[0];return n.callback=t,n.facade}var c9=typeof window<"u"?m.useLayoutEffect:m.useEffect,rb=new WeakMap;function u9(e,t){var n=l9(null,function(r){return e.forEach(function(s){return ph(s,r)})});return c9(function(){var r=rb.get(n);if(r){var s=new Set(r),i=new Set(e),o=n.current;s.forEach(function(a){i.has(a)||ph(a,null)}),i.forEach(function(a){s.has(a)||ph(a,o)})}rb.set(n,e)},[e]),n}function d9(e){return e}function f9(e,t){t===void 0&&(t=d9);var n=[],r=!1,s={read:function(){if(r)throw new Error("Sidecar: could not `read` from an `assigned` medium. `read` could be used only with `useMedium`.");return n.length?n[n.length-1]:e},useMedium:function(i){var o=t(i,r);return n.push(o),function(){n=n.filter(function(a){return a!==o})}},assignSyncMedium:function(i){for(r=!0;n.length;){var o=n;n=[],o.forEach(i)}n={push:function(a){return i(a)},filter:function(){return n}}},assignMedium:function(i){r=!0;var o=[];if(n.length){var a=n;n=[],a.forEach(i),o=n}var l=function(){var u=o;o=[],u.forEach(i)},c=function(){return Promise.resolve().then(l)};c(),n={push:function(u){o.push(u),c()},filter:function(u){return o=o.filter(u),n}}}};return s}function h9(e){e===void 0&&(e={});var t=f9(null);return t.options=qn({async:!0,ssr:!1},e),t}var $T=function(e){var t=e.sideCar,n=ga(e,["sideCar"]);if(!t)throw new Error("Sidecar: please provide `sideCar` property to import the right car");var r=t.read();if(!r)throw new Error("Sidecar medium not found");return m.createElement(r,qn({},n))};$T.isSideCarExport=!0;function p9(e,t){return e.useMedium(t),$T}var FT=h9(),mh=function(){},Zd=m.forwardRef(function(e,t){var n=m.useRef(null),r=m.useState({onScrollCapture:mh,onWheelCapture:mh,onTouchMoveCapture:mh}),s=r[0],i=r[1],o=e.forwardProps,a=e.children,l=e.className,c=e.removeScrollBar,u=e.enabled,f=e.shards,h=e.sideCar,p=e.noRelative,b=e.noIsolation,g=e.inert,x=e.allowPinchZoom,v=e.as,y=v===void 0?"div":v,w=e.gapMode,_=ga(e,["forwardProps","children","className","removeScrollBar","enabled","shards","sideCar","noRelative","noIsolation","inert","allowPinchZoom","as","gapMode"]),S=h,E=u9([n,t]),k=qn(qn({},_),s);return m.createElement(m.Fragment,null,u&&m.createElement(S,{sideCar:FT,removeScrollBar:c,shards:f,noRelative:p,noIsolation:b,inert:g,setCallbacks:i,allowPinchZoom:!!x,lockRef:n,gapMode:w}),o?m.cloneElement(m.Children.only(a),qn(qn({},k),{ref:E})):m.createElement(y,qn({},k,{className:l,ref:E}),a))});Zd.defaultProps={enabled:!0,removeScrollBar:!0,inert:!1};Zd.classNames={fullWidth:pu,zeroRight:hu};var m9=function(){if(typeof __webpack_nonce__<"u")return __webpack_nonce__};function g9(){if(!document)return null;var e=document.createElement("style");e.type="text/css";var t=m9();return t&&e.setAttribute("nonce",t),e}function y9(e,t){e.styleSheet?e.styleSheet.cssText=t:e.appendChild(document.createTextNode(t))}function v9(e){var t=document.head||document.getElementsByTagName("head")[0];t.appendChild(e)}var w9=function(){var e=0,t=null;return{add:function(n){e==0&&(t=g9())&&(y9(t,n),v9(t)),e++},remove:function(){e--,!e&&t&&(t.parentNode&&t.parentNode.removeChild(t),t=null)}}},x9=function(){var e=w9();return function(t,n){m.useEffect(function(){return e.add(t),function(){e.remove()}},[t&&n])}},VT=function(){var e=x9(),t=function(n){var r=n.styles,s=n.dynamic;return e(r,s),null};return t},b9={left:0,top:0,right:0,gap:0},gh=function(e){return parseInt(e||"",10)||0},_9=function(e){var t=window.getComputedStyle(document.body),n=t[e==="padding"?"paddingLeft":"marginLeft"],r=t[e==="padding"?"paddingTop":"marginTop"],s=t[e==="padding"?"paddingRight":"marginRight"];return[gh(n),gh(r),gh(s)]},S9=function(e){if(e===void 0&&(e="margin"),typeof window>"u")return b9;var t=_9(e),n=document.documentElement.clientWidth,r=window.innerWidth;return{left:t[0],top:t[1],right:t[2],gap:Math.max(0,r-n+t[2]-t[0])}},k9=VT(),Ro="data-scroll-locked",E9=function(e,t,n,r){var s=e.left,i=e.top,o=e.right,a=e.gap;return n===void 0&&(n="margin"),`
+  });},K8=()=>{const[e,t]=m.useState(!0),[n,r]=m.useState(!0),[s,i]=m.useState(!1),[hs,setHs]=m.useState(!1),{isMuted:o,isPlaying:a,toggleMute:l,startMusic:c}=jF();return m.useEffect(()=>(e?document.body.style.overflow="hidden":document.body.style.overflow="",()=>{document.body.style.overflow=""}),[e]),d.jsxs(d.Fragment,{children:[n&&d.jsx(wF,{onStartHero:()=>setHs(!0),onEnter:()=>{r(!1)},onStartMusic:c,onShowHeroText:()=>i(!0)}),d.jsx(ButterflyVoyager,{}),d.jsxs("main",{className:"bg-background text-foreground overflow-x-hidden",children:[d.jsx(bL,{name1:Dr.hero_name_1,name2:Dr.hero_name_2,date:Dr.wedding_date,showText:s,onVideoEnded:()=>t(!1),opening:hs||!n}),!1&&d.jsx(SectionHashtag,{targetDate:Dr.wedding_date}),d.jsx(bV,{}),d.jsx(CouplePhotoSection,{}),d.jsx(jV,{}),!1&&d.jsx(DressCodeSection,{}),!1&&d.jsx(OurStorySection,{}),d.jsx(VenueSection,{}),d.jsx(TravelGuideSection,{}),d.jsx(W8,{}),d.jsx(H8,{name1:Dr.couple_name_1,name2:Dr.couple_name_2,date:Dr.wedding_date,date2:Dr.wedding_date_2}),d.jsx("footer",{className:"site-credit-footer",children:d.jsx("a",{href:"https://wa.me/919950501350",target:"_blank",rel:"noopener noreferrer",className:"site-credit-link",children:"Made With Love By Bee Creatives 9950501350"})})]}),a&&d.jsx(xF,{isMuted:o,onToggle:l})]})},uh="admin_session_token";function IT(){const[e,t]=m.useState(!1),[n,r]=m.useState(!0);return m.useEffect(()=>{const o=sessionStorage.getItem(uh);t(!!o),r(!1)},[]),{isAuthenticated:e,loading:n,login:async(o,a)=>{try{const{data:l,error:c}=await Yd.functions.invoke("admin-login",{body:{username:o,password:a}});return c?{success:!1,error:"Connection error"}:l.success&&l.token?(sessionStorage.setItem(uh,l.token),t(!0),{success:!0}):{success:!1,error:l.error||"Invalid credentials"}}catch{return{success:!1,error:"Connection error"}}},logout:()=>{sessionStorage.removeItem(uh),t(!1)}}}function G8(){const[e,t]=m.useState(""),[n,r]=m.useState(""),[s,i]=m.useState(!1),[o,a]=m.useState(!1),{isAuthenticated:l,login:c}=IT(),{toast:u}=Rd(),f=Vd();m.useEffect(()=>{l&&f("/admin/dashboard")},[l,f]);const h=async p=>{p.preventDefault(),a(!0);const b=await c(e,n);b.success?f("/admin/dashboard"):u({title:"Error",description:b.error||"Invalid credentials",variant:"destructive"}),a(!1)};return d.jsx("div",{className:"min-h-screen flex items-center justify-center bg-background p-6",children:d.jsxs(he.div,{initial:{opacity:0,y:20},animate:{opacity:1,y:0},className:"w-full max-w-md",children:[d.jsxs("div",{className:"text-center mb-8",children:[d.jsx("h1",{className:"font-display text-3xl mb-2",children:"Admin Dashboard"}),d.jsx("p",{className:"text-muted-foreground",children:"Manage your wedding invitation"})]}),d.jsxs("form",{onSubmit:h,className:"space-y-6 card-elegant",children:[d.jsxs("div",{children:[d.jsx(Ve,{htmlFor:"username",children:"Username"}),d.jsxs("div",{className:"relative mt-2",children:[d.jsx(C2,{className:"absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground"}),d.jsx(Kn,{id:"username",type:"text",required:!0,value:e,onChange:p=>t(p.target.value),className:"pl-10",placeholder:"Username",autoComplete:"username"})]})]}),d.jsxs("div",{children:[d.jsx(Ve,{htmlFor:"password",children:"Password"}),d.jsxs("div",{className:"relative mt-2",children:[d.jsx(w2,{className:"absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground"}),d.jsx(Kn,{id:"password",type:s?"text":"password",required:!0,value:n,onChange:p=>r(p.target.value),className:"pl-10 pr-10",placeholder:"Password",autoComplete:"current-password"}),d.jsx("button",{type:"button",onClick:()=>i(!s),className:"absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground",children:s?d.jsx(y2,{className:"w-4 h-4"}):d.jsx(IS,{className:"w-4 h-4"})})]})]}),d.jsx($t,{type:"submit",className:"w-full",disabled:o,children:o?"Verifying...":"Log in"})]})]})})}const du=m.forwardRef(({className:e,...t},n)=>d.jsx("div",{ref:n,className:pe("rounded-lg border bg-card text-card-foreground shadow-sm",e),...t}));du.displayName="Card";const _m=m.forwardRef(({className:e,...t},n)=>d.jsx("div",{ref:n,className:pe("flex flex-col space-y-1.5 p-6",e),...t}));_m.displayName="CardHeader";const Sm=m.forwardRef(({className:e,...t},n)=>d.jsx("h3",{ref:n,className:pe("text-2xl font-semibold leading-none tracking-tight",e),...t}));Sm.displayName="CardTitle";const q8=m.forwardRef(({className:e,...t},n)=>d.jsx("p",{ref:n,className:pe("text-sm text-muted-foreground",e),...t}));q8.displayName="CardDescription";const fu=m.forwardRef(({className:e,...t},n)=>d.jsx("div",{ref:n,className:pe("p-6 pt-0",e),...t}));fu.displayName="CardContent";const Y8=m.forwardRef(({className:e,...t},n)=>d.jsx("div",{ref:n,className:pe("flex items-center p-6 pt-0",e),...t}));Y8.displayName="CardFooter";const Z8=Ad("inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2",{variants:{variant:{default:"border-transparent bg-primary text-primary-foreground hover:bg-primary/80",secondary:"border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80",destructive:"border-transparent bg-destructive text-destructive-foreground hover:bg-destructive/80",outline:"text-foreground"}},defaultVariants:{variant:"default"}});function Qx({className:e,variant:t,...n}){return d.jsx("div",{className:pe(Z8({variant:t}),e),...n})}const DT=()=>sessionStorage.getItem("admin_session_token")||localStorage.getItem("admin_token")||sessionStorage.getItem("admin_token");function Q8(){return aM({queryKey:["admin-guests"],queryFn:async()=>{const e=DT();if(!e)throw new Error("Not authenticated");const{data:t,error:n}=await Yd.functions.invoke("admin-guests",{headers:{Authorization:`Bearer ${e}`}});if(n)throw n;if(t.error)throw new Error(t.error);return t.guests},retry:!1})}function X8(){const e=ty();return $k({mutationFn:async t=>{const n=DT();if(!n)throw new Error("Not authenticated");const{data:r,error:s}=await Yd.functions.invoke("admin-guests",{headers:{Authorization:`Bearer ${n}`},body:{action:"delete",id:t}});if(s)throw s;if(r.error)throw new Error(r.error);return r},onSuccess:()=>{e.invalidateQueries({queryKey:["admin-guests"]})}})}var dh="focusScope.autoFocusOnMount",fh="focusScope.autoFocusOnUnmount",Xx={bubbles:!1,cancelable:!0},J8="FocusScope",qy=m.forwardRef((e,t)=>{const{loop:n=!1,trapped:r=!1,onMountAutoFocus:s,onUnmountAutoFocus:i,...o}=e,[a,l]=m.useState(null),c=gn(s),u=gn(i),f=m.useRef(null),h=Ee(t,g=>l(g)),p=m.useRef({paused:!1,pause(){this.paused=!0},resume(){this.paused=!1}}).current;m.useEffect(()=>{if(r){let g=function(w){if(p.paused||!a)return;const _=w.target;a.contains(_)?f.current=_:Fr(f.current,{select:!0})},x=function(w){if(p.paused||!a)return;const _=w.relatedTarget;_!==null&&(a.contains(_)||Fr(f.current,{select:!0}))},v=function(w){if(document.activeElement===document.body)for(const S of w)S.removedNodes.length>0&&Fr(a)};document.addEventListener("focusin",g),document.addEventListener("focusout",x);const y=new MutationObserver(v);return a&&y.observe(a,{childList:!0,subtree:!0}),()=>{document.removeEventListener("focusin",g),document.removeEventListener("focusout",x),y.disconnect()}}},[r,a,p.paused]),m.useEffect(()=>{if(a){eb.add(p);const g=document.activeElement;if(!a.contains(g)){const v=new CustomEvent(dh,Xx);a.addEventListener(dh,c),a.dispatchEvent(v),v.defaultPrevented||(e9(i9(MT(a)),{select:!0}),document.activeElement===g&&Fr(a))}return()=>{a.removeEventListener(dh,c),setTimeout(()=>{const v=new CustomEvent(fh,Xx);a.addEventListener(fh,u),a.dispatchEvent(v),v.defaultPrevented||Fr(g??document.body,{select:!0}),a.removeEventListener(fh,u),eb.remove(p)},0)}}},[a,c,u,p]);const b=m.useCallback(g=>{if(!n&&!r||p.paused)return;const x=g.key==="Tab"&&!g.altKey&&!g.ctrlKey&&!g.metaKey,v=document.activeElement;if(x&&v){const y=g.currentTarget,[w,_]=t9(y);w&&_?!g.shiftKey&&v===_?(g.preventDefault(),n&&Fr(w,{select:!0})):g.shiftKey&&v===w&&(g.preventDefault(),n&&Fr(_,{select:!0})):v===y&&g.preventDefault()}},[n,r,p.paused]);return d.jsx(me.div,{tabIndex:-1,...o,ref:h,onKeyDown:b})});qy.displayName=J8;function e9(e,{select:t=!1}={}){const n=document.activeElement;for(const r of e)if(Fr(r,{select:t}),document.activeElement!==n)return}function t9(e){const t=MT(e),n=Jx(t,e),r=Jx(t.reverse(),e);return[n,r]}function MT(e){const t=[],n=document.createTreeWalker(e,NodeFilter.SHOW_ELEMENT,{acceptNode:r=>{const s=r.tagName==="INPUT"&&r.type==="hidden";return r.disabled||r.hidden||s?NodeFilter.FILTER_SKIP:r.tabIndex>=0?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP}});for(;n.nextNode();)t.push(n.currentNode);return t}function Jx(e,t){for(const n of e)if(!n9(n,{upTo:t}))return n}function n9(e,{upTo:t}){if(getComputedStyle(e).visibility==="hidden")return!0;for(;e;){if(t!==void 0&&e===t)return!1;if(getComputedStyle(e).display==="none")return!0;e=e.parentElement}return!1}function r9(e){return e instanceof HTMLInputElement&&"select"in e}function Fr(e,{select:t=!1}={}){if(e&&e.focus){const n=document.activeElement;e.focus({preventScroll:!0}),e!==n&&r9(e)&&t&&e.select()}}var eb=s9();function s9(){let e=[];return{add(t){const n=e[0];t!==n&&(n==null||n.pause()),e=tb(e,t),e.unshift(t)},remove(t){var n;e=tb(e,t),(n=e[0])==null||n.resume()}}}function tb(e,t){const n=[...e],r=n.indexOf(t);return r!==-1&&n.splice(r,1),n}function i9(e){return e.filter(t=>t.tagName!=="A")}var hh=0;function LT(){m.useEffect(()=>{const e=document.querySelectorAll("[data-radix-focus-guard]");return document.body.insertAdjacentElement("afterbegin",e[0]??nb()),document.body.insertAdjacentElement("beforeend",e[1]??nb()),hh++,()=>{hh===1&&document.querySelectorAll("[data-radix-focus-guard]").forEach(t=>t.remove()),hh--}},[])}function nb(){const e=document.createElement("span");return e.setAttribute("data-radix-focus-guard",""),e.tabIndex=0,e.style.outline="none",e.style.opacity="0",e.style.position="fixed",e.style.pointerEvents="none",e}var hu="right-scroll-bar-position",pu="width-before-scroll-bar",o9="with-scroll-bars-hidden",a9="--removed-body-scroll-bar-size";function ph(e,t){return typeof e=="function"?e(t):e&&(e.current=t),e}function l9(e,t){var n=m.useState(function(){return{value:e,callback:t,facade:{get current(){return n.value},set current(r){var s=n.value;s!==r&&(n.value=r,n.callback(r,s))}}}})[0];return n.callback=t,n.facade}var c9=typeof window<"u"?m.useLayoutEffect:m.useEffect,rb=new WeakMap;function u9(e,t){var n=l9(null,function(r){return e.forEach(function(s){return ph(s,r)})});return c9(function(){var r=rb.get(n);if(r){var s=new Set(r),i=new Set(e),o=n.current;s.forEach(function(a){i.has(a)||ph(a,null)}),i.forEach(function(a){s.has(a)||ph(a,o)})}rb.set(n,e)},[e]),n}function d9(e){return e}function f9(e,t){t===void 0&&(t=d9);var n=[],r=!1,s={read:function(){if(r)throw new Error("Sidecar: could not `read` from an `assigned` medium. `read` could be used only with `useMedium`.");return n.length?n[n.length-1]:e},useMedium:function(i){var o=t(i,r);return n.push(o),function(){n=n.filter(function(a){return a!==o})}},assignSyncMedium:function(i){for(r=!0;n.length;){var o=n;n=[],o.forEach(i)}n={push:function(a){return i(a)},filter:function(){return n}}},assignMedium:function(i){r=!0;var o=[];if(n.length){var a=n;n=[],a.forEach(i),o=n}var l=function(){var u=o;o=[],u.forEach(i)},c=function(){return Promise.resolve().then(l)};c(),n={push:function(u){o.push(u),c()},filter:function(u){return o=o.filter(u),n}}}};return s}function h9(e){e===void 0&&(e={});var t=f9(null);return t.options=qn({async:!0,ssr:!1},e),t}var $T=function(e){var t=e.sideCar,n=ga(e,["sideCar"]);if(!t)throw new Error("Sidecar: please provide `sideCar` property to import the right car");var r=t.read();if(!r)throw new Error("Sidecar medium not found");return m.createElement(r,qn({},n))};$T.isSideCarExport=!0;function p9(e,t){return e.useMedium(t),$T}var FT=h9(),mh=function(){},Zd=m.forwardRef(function(e,t){var n=m.useRef(null),r=m.useState({onScrollCapture:mh,onWheelCapture:mh,onTouchMoveCapture:mh}),s=r[0],i=r[1],o=e.forwardProps,a=e.children,l=e.className,c=e.removeScrollBar,u=e.enabled,f=e.shards,h=e.sideCar,p=e.noRelative,b=e.noIsolation,g=e.inert,x=e.allowPinchZoom,v=e.as,y=v===void 0?"div":v,w=e.gapMode,_=ga(e,["forwardProps","children","className","removeScrollBar","enabled","shards","sideCar","noRelative","noIsolation","inert","allowPinchZoom","as","gapMode"]),S=h,E=u9([n,t]),k=qn(qn({},_),s);return m.createElement(m.Fragment,null,u&&m.createElement(S,{sideCar:FT,removeScrollBar:c,shards:f,noRelative:p,noIsolation:b,inert:g,setCallbacks:i,allowPinchZoom:!!x,lockRef:n,gapMode:w}),o?m.cloneElement(m.Children.only(a),qn(qn({},k),{ref:E})):m.createElement(y,qn({},k,{className:l,ref:E}),a))});Zd.defaultProps={enabled:!0,removeScrollBar:!0,inert:!1};Zd.classNames={fullWidth:pu,zeroRight:hu};var m9=function(){if(typeof __webpack_nonce__<"u")return __webpack_nonce__};function g9(){if(!document)return null;var e=document.createElement("style");e.type="text/css";var t=m9();return t&&e.setAttribute("nonce",t),e}function y9(e,t){e.styleSheet?e.styleSheet.cssText=t:e.appendChild(document.createTextNode(t))}function v9(e){var t=document.head||document.getElementsByTagName("head")[0];t.appendChild(e)}var w9=function(){var e=0,t=null;return{add:function(n){e==0&&(t=g9())&&(y9(t,n),v9(t)),e++},remove:function(){e--,!e&&t&&(t.parentNode&&t.parentNode.removeChild(t),t=null)}}},x9=function(){var e=w9();return function(t,n){m.useEffect(function(){return e.add(t),function(){e.remove()}},[t&&n])}},VT=function(){var e=x9(),t=function(n){var r=n.styles,s=n.dynamic;return e(r,s),null};return t},b9={left:0,top:0,right:0,gap:0},gh=function(e){return parseInt(e||"",10)||0},_9=function(e){var t=window.getComputedStyle(document.body),n=t[e==="padding"?"paddingLeft":"marginLeft"],r=t[e==="padding"?"paddingTop":"marginTop"],s=t[e==="padding"?"paddingRight":"marginRight"];return[gh(n),gh(r),gh(s)]},S9=function(e){if(e===void 0&&(e="margin"),typeof window>"u")return b9;var t=_9(e),n=document.documentElement.clientWidth,r=window.innerWidth;return{left:t[0],top:t[1],right:t[2],gap:Math.max(0,r-n+t[2]-t[0])}},k9=VT(),Ro="data-scroll-locked",E9=function(e,t,n,r){var s=e.left,i=e.top,o=e.right,a=e.gap;return n===void 0&&(n="margin"),`
   .`.concat(o9,` {
    overflow: hidden `).concat(r,`;
    padding-right: `).concat(a,"px ").concat(r,`;
