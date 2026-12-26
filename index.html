@@ -2676,8 +2676,42 @@
       }
       .claude-ev h3 {
         white-space: nowrap !important;
-        font-size: clamp(27px, 7.6vw, 44px) !important;
+        font-size: clamp(23px, 6.2vw, 42px) !important;
         line-height: 1.08 !important;
+      }
+      .claude-days,
+      .claude-day {
+        min-width: 0 !important;
+        max-width: 100% !important;
+      }
+      .claude-eh svg {
+        width: clamp(54px, 14.5vw, 82px) !important;
+        height: auto !important;
+        margin: -4px 0 !important;
+      }
+      @media (max-width: 480px) {
+        #itinerary.claude-prog-section {
+          padding-inline: 16px !important;
+        }
+        .claude-day {
+          padding-left: 42px !important;
+        }
+        .claude-rail {
+          left: 12px !important;
+        }
+        .claude-ev::before {
+          left: -38.5px !important;
+        }
+        .claude-ev dl div {
+          gap: 10px !important;
+        }
+        .claude-ev dt,
+        .claude-ev dd {
+          font-size: 17px !important;
+        }
+        .claude-ev dd small {
+          font-size: 14px !important;
+        }
       }
     </style>
   </head>
