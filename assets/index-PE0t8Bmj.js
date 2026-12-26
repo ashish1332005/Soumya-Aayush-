@@ -587,7 +587,7 @@ function bV(){
           d.jsx("img", {
             src: "/garland.webp",
             alt: "",
-            className: "w-full max-w-[440px] mx-auto mb-2 pointer-events-none select-none",
+            className: "invitation-top-garland pointer-events-none select-none",
             draggable: !1
           }),
           /* Invocation */
@@ -753,12 +753,12 @@ function jV() {
   const days = [
     ["6", "Saturday", [
       ["Shubh Aarambh", "kalash", "Blessings of God", "", [["Hathdan", "7:00 am", 0], ["Kalash", "8:30 am", 0], ["Breakfast", "8:30 am", 1]]],
-      ["Haldi in Bloom", "haldi", "Haldi & Carnival Bloom", "A bright colourful afternoon of haldi, laughter & memories we’ll hold dear.", [["Haldi & Carnival Bloom", "10:30 am", 1], ["Followed by Lunch", "1:00 pm", 1]]],
-      ["Surmayi Shaam", "music", "Ring Ceremony & Sangeet", "Dance, sing & celebrate love under the stars tonight.", [["Dinner", "7:00 pm", 1], ["Ring Ceremony & Sangeet", "8:00 pm", 1]]]
+      ["Carnival Bloom & Haldi", "haldi", "Haldi Hues & Cheer", "A bright colourful afternoon of haldi, laughter & memories we’ll hold dear.", [["Carnival Bloom & Haldi", "10:30 am", 0], ["Lunch", "12:30 pm", 0]]],
+      ["Surmayi Shaam", "music", "Sangeet", "Dance, sing & celebrate love under the stars tonight.", [["Dinner", "5:00 pm", 1], ["Ring Ceremony & Sangeet", "7:30 pm", 0]]]
     ]],
     ["7", "Sunday", [
-      ["Sacred Vows", "mandap", "Wedding Ceremony", "", [["Breakfast", "8:00 am", 1], ["Baraat Swagat & Toran", "10:30 am", 0], ["Varmala & Pheras", "11:00 am", 1]]],
-      ["Shubh Milan", "lamp", "Sajjangot & Reception", "", [["Sajjangot (Lunch)", "12:00 pm", 1], ["Reception", "7:00 pm", 1]]]
+      ["Sacred Vows", "mandap", "Wedding Ceremony", "", [["Breakfast", "8:30 am", 0], ["Baraat Swagat & Toran", "10:30 am", 0], ["Varmala & Pheras", "11:30 am", 0], ["Sajjangot (Lunch)", "12:00 pm", 0]]],
+      ["Shubh Milan", "lamp", "Reception & Dinner", "", [["Dinner", "5:00 pm", 1], ["Reception", "7:00 pm", 1]]]
     ]]
   ];
   const ringSvg = '<svg viewBox="0 0 24 34" aria-hidden="true"><defs><linearGradient id="auRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9cf9d"/><stop offset=".5" stop-color="#b98a50"/><stop offset="1" stop-color="#dcbb84"/></linearGradient></defs><ellipse class="hl" cx="12" cy="18" rx="12" ry="16"/><circle cx="12" cy="21.5" r="8" fill="none" stroke="url(#auRing)" stroke-width="1.3"/><path d="M9.8 11.8L12 14.2l2.2-2.4" fill="none" stroke="#b98a50" stroke-width=".8" stroke-linecap="round"/><path fill="#f4f9fd" stroke="#9fb9cf" stroke-width=".5" stroke-linejoin="round" d="M8.2 8.6l1.7-2.3h4.2l1.7 2.3L12 13z"/><path fill="#d3e5f3" d="M10.4 8.6h3.2L12 13z"/><path fill="none" stroke="#9fb9cf" stroke-width=".4" d="M8.2 8.6h7.6"/></svg>';
@@ -813,16 +813,6 @@ function jV() {
             }, ei))
           ]
         }, di))
-      }),
-      d.jsx("p", {
-        style: { marginTop: "48px" },
-        children: d.jsx("a", {
-          className: "claude-pill-btn",
-          target: "_blank",
-          rel: "noopener noreferrer",
-          href: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Soumya+%26+Aayush+Wedding&dates=20270306/20270308&location=The+Imperial+Prime,+Bhilwara,+Rajasthan",
-          children: "Add to Google Calendar"
-        })
       })
     ]
   });
@@ -1115,17 +1105,16 @@ function DressCodeSection(){
 }function TravelGuideSection() {
   const travelOptions = [
     { title: "Warm Regards", items: ["Pradeep Singh, Dilip Singh, Prakram Singh, Avni Kumar, Mahendra Singh, Rajendra Singh, Manoj, Jitendra, Virendra, Shrey, Chirag, Bhavya & Chhajer Family."] },
-    { title: "Welcome", items: ["Veena – Ravi Kumar Jain", "Meena – Shripal Bodana", "Seema – Y. K. Lodha", "Sanjeev – Suman", "Nishtha – Piyush"] },
+    { title: "Welcome", items: ["Veena – Ravi Kumar Jain", "Meena – Shripal Bodana", "Seema – Y. K. Lodha", "Sanjeev – Suman", "Nishtha – Piyush", "Princy"] },
     { title: "Mithi Manuhaar", items: ["Ms. Shravya Nagori"] }
   ];
   const noteGroups = [
     { title: "Maatru Sajjan", items: [
-      ["Dugar Family", "Harak Chand, Navratan Mal, Roshanlal, Rajendra Kumar, Surendra Kumar, Devi Singh, Mahaveer, Gautam, Ankit, Rahul, Rohit, Ankur, Anant, Mehu & all Dugar Family"]
+      ["Dugar Family", "Harak Chand, Navratan Mal, Roshanlal, Rajendra Kumar, Surendra Kumar, Devi Singh, Ankur, Anant, Mehu & all Dugar Family"]
     ]},
     { title: "With Best Compliments", items: [
       ["Firm", "CHHAJED & CHHAJED CO. Chartered Accountants, Bhilwara"],
-      ["Financial Services", "CHHAJED FINANCIAL SERVICES, Mumbai"],
-      ["Samdi Sresth", "With love and warm regards from both families."]
+      ["Financial Services", "CHHAJED FINANCIAL SERVICES, Mumbai"]
     ]}
   ];
   return d.jsx("section", {
@@ -1134,7 +1123,10 @@ function DressCodeSection(){
     children: d.jsxs("div", {
       className: "travel-guide-inner",
       children: [
-        d.jsx("header", { className: "travel-guide-heading", children: d.jsx("h2", { children: "With Love & Blessings" }) }),
+        d.jsxs("header", { className: "travel-guide-heading", children: [
+          d.jsx("h2", { children: "With Love & Blessings" }),
+          d.jsx("p", { children: "Chhajed Family" })
+        ] }),
         d.jsxs("div", { className: "travel-guide-panel", children: [
           d.jsx("div", { className: "travel-route-grid", children: travelOptions.map((route) => d.jsxs("article", {
             className: "travel-route-card",
