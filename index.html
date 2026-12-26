@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preload" as="image" href="/assets/wedding/opening-first-frame.jpg">
     <link rel="stylesheet" href="https://use.typekit.net/jzm0juw.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2666,10 +2667,22 @@
         max-width: 520px !important;
         margin: 0 auto 12px !important;
       }
+      /* Textured metallic gold foil effect on 1st page logo + single-line Celebrations headings */
+      .claude-hero-logo .foil {
+        background:
+          repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.14) 0 1px, transparent 1px 4px),
+          linear-gradient(105deg, #8e5d28 0 38%, #c9964f 45%, #f7e2b5 50%, #c9964f 55%, #8e5d28 62% 100%) 100% 0 / 320% 100% !important;
+        filter: drop-shadow(0 2px 3px rgba(96, 62, 24, 0.28));
+      }
+      .claude-ev h3 {
+        white-space: nowrap !important;
+        font-size: clamp(27px, 7.6vw, 44px) !important;
+        line-height: 1.08 !important;
+      }
     </style>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=192"></script>
+    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=193"></script>
   </body>
 </html>
