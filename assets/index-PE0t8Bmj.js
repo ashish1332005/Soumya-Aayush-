@@ -556,42 +556,26 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
 }
 const WF=1,HF="5f00c8fb-9224-49e9-93f2-9936e25e5082",KF="3f9d9875-eabc-44df-87dc-3ba667b34959",GF="/assets/wedding/vintage_ivory_botanical_frame.png?v=15",qF="a/v1/3f9d9875-eabc-44df-87dc-3ba667b34959/5f00c8fb-9224-49e9-93f2-9936e25e5082/details-embroidery-2.png",YF="details-embroidery-2.png",ZF=176406,QF="image/webp",XF="2026-08-01T21:37:52Z",OC={version:WF,asset_id:HF,project_id:KF,url:GF,r2_key:qF,original_filename:YF,size:ZF,content_type:QF,created_at:XF};
 function bV(){
-  return d.jsxs("section", {
+  return d.jsx("section", {
     id: "invitation",
-    className: "relative w-full overflow-hidden bg-[#fcfbf9] invitation-curtain-section",
-    children: [
-      /* Full-bleed Animated Curtains (Parde) */
-      d.jsx("img", {
-        src: "/assets/wedding/curtain_top.png",
-        alt: "",
-        className: "invitation-curtain-top",
-        draggable: !1,
-        "aria-hidden": !0
-      }),
-      d.jsx("img", {
-        src: "/assets/wedding/curtain_left.png",
-        alt: "",
-        className: "invitation-curtain-left",
-        draggable: !1,
-        "aria-hidden": !0
-      }),
-      d.jsx("img", {
-        src: "/assets/wedding/curtain_right.png",
-        alt: "",
-        className: "invitation-curtain-right",
-        draggable: !1,
-        "aria-hidden": !0
-      }),
-      d.jsx("div", {
-        className: "relative z-20 w-full max-w-2xl mx-auto",
-        children: d.jsxs(he.div, {
-          initial: {opacity: 0, y: 30},
-          whileInView: {opacity: 1, y: 0},
-          viewport: {once: !0},
-          transition: {duration: 0.8},
-          className: "relative text-center space-y-2 sm:space-y-3 md:space-y-4 invitation-card",
-          children: [
-            /* Invocation */
+    className: "relative w-full overflow-hidden bg-[#fcfbf9] invitation-floral-section",
+    children: d.jsx("div", {
+      className: "relative z-20 w-full max-w-2xl mx-auto",
+      children: d.jsxs(he.div, {
+        initial: {opacity: 0, y: 30},
+        whileInView: {opacity: 1, y: 0},
+        viewport: {once: !0},
+        transition: {duration: 0.8},
+        className: "relative text-center space-y-2 sm:space-y-3 md:space-y-4 invitation-card",
+        children: [
+          /* Floral Garland (Claude style) */
+          d.jsx("img", {
+            src: "/garland.webp",
+            alt: "",
+            className: "invitation-floral-garland mx-auto",
+            draggable: !1
+          }),
+          /* Invocation */
           d.jsxs("div", {
             className: "relative z-20 flex flex-col items-center justify-center space-y-1.5 pt-2 sm:pt-4",
             children: [
@@ -705,7 +689,6 @@ function bV(){
         ]
       })
     })
-    ]
   });
 }
 
