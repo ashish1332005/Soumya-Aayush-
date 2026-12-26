@@ -341,15 +341,6 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
               d.jsx("p", { className: "hero-date-line", children: "6th & 7th March 2027" }),
               d.jsx("p", { className: "hero-venue-line", children: "The Imperial Prime, Bhilwara" })
             ]
-          }),
-          d.jsxs("div", {
-            className: "hero-countdown-row hero-countdown-clean mt-2.5",
-            children: [
-              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: String(cd.days).padStart(2, "0") }), d.jsx("span", { className: "hero-cd-lbl", children: "days" })] }),
-              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: String(cd.hours).padStart(2, "0") }), d.jsx("span", { className: "hero-cd-lbl", children: "hours" })] }),
-              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: String(cd.minutes).padStart(2, "0") }), d.jsx("span", { className: "hero-cd-lbl", children: "minutes" })] }),
-              d.jsxs("div", { className: "hero-cd-cell", children: [d.jsx("span", { className: "hero-cd-num", children: String(cd.seconds).padStart(2, "0") }), d.jsx("span", { className: "hero-cd-lbl", children: "seconds" })] })
-            ]
           })
         ]
       }),
@@ -572,68 +563,31 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
 }
 const WF=1,HF="5f00c8fb-9224-49e9-93f2-9936e25e5082",KF="3f9d9875-eabc-44df-87dc-3ba667b34959",GF="/assets/wedding/vintage_ivory_botanical_frame.png?v=15",qF="a/v1/3f9d9875-eabc-44df-87dc-3ba667b34959/5f00c8fb-9224-49e9-93f2-9936e25e5082/details-embroidery-2.png",YF="details-embroidery-2.png",ZF=176406,QF="image/webp",XF="2026-08-01T21:37:52Z",OC={version:WF,asset_id:HF,project_id:KF,url:GF,r2_key:qF,original_filename:YF,size:ZF,content_type:QF,created_at:XF};
 function bV(){
-  return d.jsx("section", {
+  return d.jsxs("section", {
     id: "invitation",
     className: "relative w-full overflow-hidden bg-[#fcfbf9] invitation-clean-section",
-    children: d.jsx("div", {
-      className: "relative z-20 w-full max-w-2xl mx-auto",
-      children: d.jsxs(he.div, {
-        initial: {opacity: 0, y: 30},
-        whileInView: {opacity: 1, y: 0},
-        viewport: {once: !0},
-        transition: {duration: 0.8},
-        className: "relative text-center space-y-2 sm:space-y-3 md:space-y-4 invitation-card",
-        children: [
-          d.jsx("img", {
-            src: "/garland.webp",
-            alt: "",
-            className: "invitation-top-garland pointer-events-none select-none",
-            draggable: !1
-          }),
-          /* Invocation */
-          d.jsxs("div", {
-            className: "relative z-20 flex flex-col items-center justify-center space-y-1.5 pt-2 sm:pt-4",
-            children: [
-              d.jsxs("svg", {
-                viewBox: "0 0 80 80",
-                className: "w-11 h-11 sm:w-13 sm:h-13 text-[#8b6534] mx-auto mb-1",
-                fill: "none",
-                xmlns: "http://www.w3.org/2000/svg",
-                "aria-label": "Jain Symbol",
-                children: [
-                  d.jsx("path", { d: "M40 8 L58 24 L50 42 L58 64 L40 72 L22 64 L30 42 L22 24 Z", stroke: "currentColor", strokeWidth: "1.8", fill: "rgba(185,152,92,0.08)" }),
-                  d.jsx("path", { d: "M28 19 Q40 27 52 19", stroke: "currentColor", strokeWidth: "1.8", strokeLinecap: "round" }),
-                  d.jsx("circle", { cx: "40", cy: "15.5", r: "2", fill: "currentColor" }),
-                  d.jsx("circle", { cx: "35", cy: "25", r: "1.3", fill: "currentColor" }),
-                  d.jsx("circle", { cx: "40", cy: "25", r: "1.3", fill: "currentColor" }),
-                  d.jsx("circle", { cx: "45", cy: "25", r: "1.3", fill: "currentColor" }),
-                  d.jsx("path", { d: "M40 31 V43 M34 37 H46 M40 31 H45 M40 43 H35 M34 37 V32 M46 37 V42", stroke: "currentColor", strokeWidth: "1.6", strokeLinecap: "round" }),
-                  d.jsx("circle", { cx: "40", cy: "56", r: "7.5", stroke: "currentColor", strokeWidth: "1.5" }),
-                  d.jsx("circle", { cx: "40", cy: "56", r: "2", fill: "currentColor" }),
-                  d.jsx("path", { d: "M40 48.5 V63.5 M32.5 56 H47.5", stroke: "currentColor", strokeWidth: "1.2" })
-                ]
-              }),
-              d.jsx("p", {
-                className: "text-[#f5e7c7] font-semibold text-sm sm:text-base md:text-lg tracking-wider invitation-mantra",
-                style: {fontFamily: "'Playfair Display', serif"},
-                children: "Shree Mahaveeray Namah"
-              }),
-              d.jsx("div", {
-                className: "space-y-0.5 text-xs sm:text-sm text-[#f5e7c7] font-medium leading-relaxed max-w-md mx-auto",
-                children: [
-                  d.jsx("p", {children: "With divine blessings of grand parents"})
-                ]
-              }),
-              d.jsxs("div", {
-                className: "flex items-center justify-center gap-3 pt-1 text-[#bfa268]",
-                children: [
-                  d.jsx("span", {className: "w-12 sm:w-20 h-px bg-gradient-to-r from-transparent to-[#bfa268]"}),
-                  d.jsx("span", {className: "text-xs sm:text-sm", children: "✤"}),
-                  d.jsx("span", {className: "w-12 sm:w-20 h-px bg-gradient-to-l from-transparent to-[#bfa268]"})
-                ]
-              })
-            ]
-          }),
+    children: [
+      d.jsx("div", { className: "inv-leaf", "aria-hidden": !0, children: d.jsx("img", { src: "/corner.webp", alt: "", draggable: !1 }) }),
+      d.jsx("div", { className: "inv-leaf inv-leaf-right", "aria-hidden": !0, children: d.jsx("img", { src: "/corner.webp", alt: "", draggable: !1 }) }),
+      d.jsx("div", {
+        className: "relative z-20 w-full max-w-2xl mx-auto",
+        children: d.jsxs(he.div, {
+          initial: {opacity: 0, y: 30},
+          whileInView: {opacity: 1, y: 0},
+          viewport: {once: !0},
+          transition: {duration: 0.8},
+          className: "relative text-center space-y-2 sm:space-y-3 md:space-y-4 invitation-card",
+          children: [
+            d.jsx("img", {
+              src: "/garland.webp",
+              alt: "",
+              className: "invitation-top-garland pointer-events-none select-none",
+              draggable: !1
+            }),
+            d.jsx("p", {
+              className: "invitation-blessings-lead",
+              children: "With divine blessings of grandparents"
+            }),
 
           /* Host Parents & Lineage */
           d.jsxs("div", {
@@ -704,6 +658,7 @@ function bV(){
         ]
       })
     })
+    ]
   });
 }
 
@@ -711,6 +666,13 @@ const tV=1,nV="14c85bd5-d8fd-4897-b67a-eef5d9d15427",rV="3f9d9875-eabc-44df-87dc
 const _V=1,SV="ac682b5b-4d77-408f-b7c9-227bee99656b",kV="3f9d9875-eabc-44df-87dc-3ba667b34959",EV="/__l5e/assets-v1/ac682b5b-4d77-408f-b7c9-227bee99656b/dress-code-embroidery-2.png",CV="a/v1/3f9d9875-eabc-44df-87dc-3ba667b34959/ac682b5b-4d77-408f-b7c9-227bee99656b/dress-code-embroidery-2.png",TV="dress-code-embroidery-2.png",RV=127586,PV="image/webp",NV="2026-08-01T21:36:04Z",MC={version:_V,asset_id:SV,project_id:kV,url:EV,r2_key:CV,original_filename:TV,size:RV,content_type:PV,created_at:NV};
 
 function CouplePhotoSection() {
+  const [cd, setCd] = m.useState({days: 0, hours: 0, minutes: 0, seconds: 0});
+  m.useEffect(() => {
+    const tick = () => setCd(OF("2027-03-06T07:00:00"));
+    tick();
+    const timer = setInterval(tick, 1e3);
+    return () => clearInterval(timer);
+  }, []);
   return d.jsxs("section", {
     className: "couple-pic-section",
     children: [
@@ -736,6 +698,17 @@ function CouplePhotoSection() {
       d.jsxs("p", {
         className: "couple-pic-caption",
         children: ["With loved ones near and promises true,", d.jsx("br", {}), "we begin a lifetime as one, not two."]
+      }),
+      d.jsxs("div", {
+        className: "claude-cd",
+        role: "timer",
+        "aria-label": "Time until the celebrations begin",
+        children: [
+          d.jsxs("div", { children: [d.jsx("b", { children: String(cd.days).padStart(2, "0") }), d.jsx("span", { children: "days" })] }),
+          d.jsxs("div", { children: [d.jsx("b", { children: String(cd.hours).padStart(2, "0") }), d.jsx("span", { children: "hours" })] }),
+          d.jsxs("div", { children: [d.jsx("b", { children: String(cd.minutes).padStart(2, "0") }), d.jsx("span", { children: "minutes" })] }),
+          d.jsxs("div", { children: [d.jsx("b", { children: String(cd.seconds).padStart(2, "0") }), d.jsx("span", { children: "seconds" })] })
+        ]
       })
     ]
   });

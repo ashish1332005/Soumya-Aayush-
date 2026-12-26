@@ -2389,30 +2389,179 @@
         padding: 4px 0 !important;
       }
       #invitation.invitation-clean-section {
+        position: relative !important;
         background-color: #fcfbf9 !important;
-        padding: 0 20px clamp(28px, 5vw, 48px) !important;
+        padding: 0 24px clamp(36px, 6vw, 64px) !important;
         min-height: auto !important;
-        overflow: visible !important;
+        overflow-x: clip !important;
+        overflow-y: visible !important;
       }
+      #invitation .inv-leaf {
+        position: absolute;
+        top: -12px;
+        left: -12px;
+        width: clamp(140px, 38vw, 340px);
+        pointer-events: none;
+        z-index: 5;
+      }
+      #invitation .inv-leaf.inv-leaf-right {
+        left: auto;
+        right: -12px;
+        transform: scaleX(-1);
+      }
+      #invitation .inv-leaf img {
+        width: 100%;
+        height: auto;
+        transform-origin: 0 0;
+        animation: inv-leaf-sway 8s ease-in-out infinite alternate;
+      }
+      #invitation .inv-leaf.inv-leaf-right img { animation-duration: 10s; }
+      @keyframes inv-leaf-sway { from { transform: rotate(-2deg); } to { transform: rotate(2.2deg); } }
       #invitation.invitation-clean-section .invitation-card {
         padding: 0 !important;
         min-height: auto !important;
-        gap: 6px !important;
+        gap: 12px !important;
       }
       #invitation.invitation-clean-section .invitation-top-garland {
-        width: min(100vw, 560px) !important;
-        max-width: min(100vw, 560px) !important;
-        margin: -34px auto 4px !important;
+        width: min(100vw, 520px) !important;
+        max-width: min(100vw, 520px) !important;
+        margin: -24px auto 10px !important;
         position: relative;
         z-index: 30;
       }
       #invitation.invitation-clean-section .invitation-card > :not(.invitation-top-garland) {
-        max-width: min(92vw, 560px) !important;
+        max-width: min(92vw, 600px) !important;
+      }
+      #invitation .invitation-blessings-lead {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 21px !important;
+        font-style: italic !important;
+        color: #79605b !important;
+        line-height: 1.5 !important;
+      }
+      #invitation .invitation-host-name {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 24px !important;
+        font-weight: 500 !important;
+        line-height: 1.35 !important;
+        color: #4d3a37 !important;
+      }
+      #invitation .invitation-host-copy {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 19px !important;
+        font-style: normal !important;
+        line-height: 1.55 !important;
+        color: #4d3a37 !important;
+      }
+      #invitation .invitation-couple-name {
+        font-family: 'Pinyon Script', cursive !important;
+        font-size: clamp(58px, 17vw, 98px) !important;
+        font-weight: 400 !important;
+        line-height: 0.98 !important;
+        color: #9a5260 !important;
+        padding: 0.06em 0 0.14em !important;
+      }
+      #invitation .invitation-parentage {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 19px !important;
+        font-weight: 400 !important;
+        line-height: 1.55 !important;
+        color: #4d3a37 !important;
+      }
+      #invitation .invitation-connector > span:nth-child(2) {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 25px !important;
+        font-style: italic !important;
+        color: #79605b !important;
+      }
+
+      /* Claude Countdown under Couple Photo */
+      .claude-cd {
+        display: flex;
+        justify-content: center;
+        gap: clamp(18px, 6vw, 44px);
+        margin-top: 44px;
+      }
+      .claude-cd b {
+        display: block;
+        font-family: 'EB Garamond', Georgia, serif !important;
+        color: #9a5260 !important;
+        font-size: clamp(44px, 12.5vw, 62px) !important;
+        font-weight: 400 !important;
+        line-height: 1 !important;
+        font-variant-numeric: lining-nums tabular-nums;
+      }
+      .claude-cd span {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 17px !important;
+        color: #79605b !important;
+      }
+
+      /* Unify Venue, Family, RSVP & Footer font sizes to match Claude exactly */
+      #venue .venue-card {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding-top: 24px !important;
+      }
+      #venue .venue-place-name {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 28px !important;
+        font-weight: 500 !important;
+        letter-spacing: 0 !important;
+        text-transform: none !important;
+        color: #4d3a37 !important;
+      }
+      #venue .venue-date-block > p {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 19px !important;
+        font-weight: 400 !important;
+        letter-spacing: 0 !important;
+        color: #4d3a37 !important;
+      }
+      #travel-guide .travel-guide-heading > p:last-child {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 21px !important;
+        font-style: italic !important;
+        color: #79605b !important;
+      }
+      #travel-guide .travel-route-card h3,
+      #travel-guide .travel-note-group > h4 {
+        font-family: 'Pinyon Script', cursive !important;
+        font-size: 39px !important;
+        font-weight: 400 !important;
+        color: #9a5260 !important;
+      }
+      #travel-guide .travel-route-card li strong,
+      #travel-guide .travel-notes-grid p {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 20px !important;
+        font-weight: 400 !important;
+        line-height: 1.6 !important;
+        color: #4d3a37 !important;
+      }
+      #travel-guide .travel-notes-grid h5 {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 18px !important;
+        font-style: italic !important;
+        font-weight: 400 !important;
+        color: #79605b !important;
+      }
+      footer:not(.site-credit-footer) p:first-child {
+        font-family: 'Pinyon Script', cursive !important;
+        font-size: clamp(50px, 14vw, 84px) !important;
+        font-weight: 400 !important;
+        color: #9a5260 !important;
+      }
+      footer:not(.site-credit-footer) p:not(:first-child) {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 19px !important;
+        color: #4d3a37 !important;
       }
     </style>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=190"></script>
+    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=191"></script>
   </body>
 </html>
