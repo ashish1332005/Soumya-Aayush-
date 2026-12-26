@@ -1807,39 +1807,45 @@
         text-shadow: 0 1px 3px rgba(255, 255, 255, 0.98), 0 0 10px rgba(255, 255, 255, 0.95) !important;
       }
 
-      /* Pillar section: white bg + text strictly inside blank center between pillars */
+      /* Pillar section: white bg + larger pillars touching the top hero section */
       #hashtag-section {
         background-color: #fcfbf9 !important;
+        overflow-x: clip !important;
+        overflow-y: visible !important;
+        padding-top: clamp(48px, 8vw, 84px) !important;
+        padding-bottom: clamp(48px, 8vw, 84px) !important;
       }
       #hashtag-section .hashtag-pillar {
         position: absolute;
-        top: 0;
+        top: -22px;
         bottom: 0;
-        height: 100%;
-        width: clamp(68px, 21vw, 185px);
-        object-fit: contain;
-        z-index: 1;
-        opacity: 0.96;
+        height: calc(100% + 22px);
+        width: clamp(92px, 27vw, 240px);
+        object-fit: cover;
+        z-index: 25;
+        opacity: 0.98;
       }
       #hashtag-section .hashtag-pillar-left {
-        left: clamp(-14px, -1.5vw, -4px);
-        object-position: left center;
+        left: clamp(-24px, -2.5vw, -8px);
+        object-position: left top;
       }
       #hashtag-section .hashtag-pillar-right {
-        right: clamp(-14px, -1.5vw, -4px);
-        object-position: right center;
+        right: clamp(-24px, -2.5vw, -8px);
+        object-position: right top;
       }
       #hashtag-section .hashtag-center-copy {
         width: 100%;
-        max-width: min(56vw, 440px);
+        max-width: min(54vw, 430px);
         margin-inline: auto;
       }
       @media (max-width: 480px) {
         #hashtag-section .hashtag-pillar {
-          width: clamp(64px, 20vw, 88px);
+          top: -16px;
+          height: calc(100% + 16px);
+          width: clamp(82px, 25vw, 112px);
         }
         #hashtag-section .hashtag-center-copy {
-          max-width: 58vw;
+          max-width: 54vw;
         }
         #hashtag-section .hashtag-title {
           font-size: clamp(1rem, 4.4vw, 1.35rem) !important;
@@ -2379,6 +2385,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=187"></script>
+    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=188"></script>
   </body>
 </html>

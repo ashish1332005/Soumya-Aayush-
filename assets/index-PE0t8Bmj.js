@@ -290,7 +290,7 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
         animate: videoDone ? {opacity: 1, scale: 1, y: 0} : {opacity: 0, scale: 0.96, y: 16},
         transition: {duration: 1.0, ease: "easeOut"},
         className: "hero-center-stack absolute inset-x-0 z-20 flex flex-col items-center text-center px-4 pointer-events-none",
-        style: { top: "13%", left: 0, right: 0, marginLeft: "auto", marginRight: "auto", width: "100%", visibility: videoDone ? "visible" : "hidden" },
+        style: { top: "18%", left: 0, right: 0, marginLeft: "auto", marginRight: "auto", width: "100%", visibility: videoDone ? "visible" : "hidden" },
         children: [
           d.jsxs("div", {
             className: "flex flex-col items-center gap-0.5 mb-1",
@@ -333,13 +333,6 @@ stay@comolaketravel.it`,"accommodation.perNight":"per night · incl. taxes & bre
                   d.jsx("i", { style: { left: "37%", top: "58%", animationDelay: "2.2s" } })
                 ]
               })
-            ]
-          }),
-          d.jsxs("div", {
-            className: "hero-date-venue mt-2 space-y-0.5",
-            children: [
-              d.jsx("p", { className: "hero-date-line", children: "6th & 7th March 2027" }),
-              d.jsx("p", { className: "hero-venue-line", children: "The Imperial Prime, Bhilwara" })
             ]
           })
         ]
