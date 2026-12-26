@@ -1604,14 +1604,10 @@
 
       /* Refined spacing so logo, couple names, invitation text & itinerary fit cleanly inside borders */
       .hero-center-stack {
-        padding: 12px 18px 14px;
-        border-radius: 28px;
-        background: radial-gradient(ellipse 88% 82% at 50% 48%,
-          rgba(255, 255, 255, 0.86) 0%,
-          rgba(252, 251, 249, 0.68) 54%,
-          rgba(252, 251, 249, 0.12) 86%,
-          transparent 100%
-        );
+        padding: 0 16px;
+        border-radius: 0;
+        background: transparent !important;
+        box-shadow: none !important;
       }
       .hero-big-logo {
         width: clamp(132px, 34vw, 182px) !important;
@@ -1732,11 +1728,72 @@
         background-color: #fcfbf9 !important;
       }
       #travel-guide .travel-guide-panel {
-        background: #ffffff !important;
-        border-color: rgba(185, 160, 118, 0.28) !important;
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+      }
+      #travel-guide .travel-route-grid {
+        border-bottom: none !important;
+        padding: 8px 0 24px !important;
+        gap: 28px !important;
+      }
+      #travel-guide .travel-route-card,
+      #travel-guide .travel-route-card + .travel-route-card {
+        border: none !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        padding: 8px 10px !important;
+      }
+      #travel-guide .travel-route-card h3,
+      #travel-guide .travel-note-group > h4 {
+        font-family: 'Pinyon Script', cursive !important;
+        font-size: clamp(32px, 8vw, 42px) !important;
+        font-weight: 400 !important;
+        letter-spacing: 0.01em !important;
+        text-transform: none !important;
+        color: #9a5260 !important;
+        border-bottom: none !important;
+        margin-bottom: 6px !important;
+        padding-bottom: 0 !important;
+      }
+      #travel-guide .travel-route-card li strong {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 19px !important;
+        font-weight: 400 !important;
+        color: #4d3a37 !important;
+        line-height: 1.55 !important;
+      }
+      #travel-guide .travel-notes {
+        padding: 12px 0 0 !important;
+      }
+      #travel-guide .travel-notes-title {
+        display: none !important;
+      }
+      #travel-guide .travel-notes-grid {
+        grid-template-columns: 1fr !important;
+        gap: 14px !important;
       }
       #travel-guide .travel-notes-grid article {
-        background: #fcfbf9 !important;
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 4px 10px !important;
+      }
+      #travel-guide .travel-notes-grid h5 {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 17px !important;
+        font-style: italic !important;
+        font-weight: 500 !important;
+        color: #79605b !important;
+        text-transform: none !important;
+      }
+      #travel-guide .travel-notes-grid p {
+        font-family: 'EB Garamond', Georgia, serif !important;
+        font-size: 19px !important;
+        color: #4d3a37 !important;
+        line-height: 1.55 !important;
       }
       .ss-opening-scroll-cue::before {
         background: radial-gradient(ellipse 85% 75% at 50% 50%,
@@ -1830,7 +1887,7 @@
         width: 100% !important;
         max-width: none !important;
         height: auto !important;
-        max-height: clamp(170px, 40vw, 270px) !important;
+        max-height: clamp(195px, 46vw, 310px) !important;
         object-fit: cover !important;
         object-position: top center !important;
         pointer-events: none !important;
@@ -1846,7 +1903,7 @@
         top: 0 !important;
         bottom: 0 !important;
         height: 100% !important;
-        width: clamp(62px, 18vw, 175px) !important;
+        width: clamp(76px, 22vw, 220px) !important;
         max-width: none !important;
         object-fit: fill !important;
         pointer-events: none !important;
@@ -2322,6 +2379,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=186"></script>
+    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=187"></script>
   </body>
 </html>
