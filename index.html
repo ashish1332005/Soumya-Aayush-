@@ -1603,9 +1603,123 @@
       }
 
       /* Refined spacing so logo, couple names, invitation text & itinerary fit cleanly inside borders */
+      .hero-center-stack {
+        padding: 12px 18px 14px;
+        border-radius: 28px;
+        background: radial-gradient(ellipse 88% 82% at 50% 48%,
+          rgba(255, 255, 255, 0.86) 0%,
+          rgba(252, 251, 249, 0.68) 54%,
+          rgba(252, 251, 249, 0.12) 86%,
+          transparent 100%
+        );
+      }
+      .hero-big-logo {
+        width: clamp(132px, 34vw, 182px) !important;
+        height: auto !important;
+        margin-bottom: 2px;
+      }
       .hero-couple-name {
-        font-size: clamp(3.9rem, 12.5vw, 5rem) !important;
-        line-height: 0.94 !important;
+        font-family: 'Great Vibes', 'Alex Brush', 'Greysilya Regular', cursive !important;
+        font-size: clamp(3rem, 11vw, 4.3rem) !important;
+        line-height: 0.96 !important;
+        font-weight: 400 !important;
+        color: #1f3326 !important;
+      }
+      .hero-with-word {
+        font-family: 'Cormorant Garamond', 'Playfair Display', serif !important;
+        font-size: clamp(1rem, 3.6vw, 1.3rem) !important;
+        color: #7a5c32 !important;
+        text-transform: lowercase !important;
+        letter-spacing: 0.06em;
+      }
+      .hero-date-line {
+        font-family: 'Cinzel', 'Playfair Display', serif !important;
+        font-size: clamp(11px, 3vw, 14px) !important;
+        font-weight: 600 !important;
+        letter-spacing: 0.14em !important;
+        text-transform: uppercase;
+        color: #2c2014 !important;
+        text-shadow: 0 1px 4px rgba(255, 255, 255, 0.95);
+      }
+      .hero-venue-line {
+        font-family: 'Cormorant Garamond', 'Playfair Display', serif !important;
+        font-size: clamp(13px, 3.4vw, 16px) !important;
+        font-weight: 600 !important;
+        font-style: italic;
+        color: #6b4f27 !important;
+        text-shadow: 0 1px 4px rgba(255, 255, 255, 0.95);
+      }
+      .hero-countdown-row {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        width: min(84vw, 310px);
+        padding: 7px 8px;
+        border: 1px solid rgba(139, 101, 52, 0.28);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.84);
+        box-shadow: 0 6px 20px rgba(61, 39, 22, 0.08);
+        backdrop-filter: blur(4px);
+      }
+      .hero-cd-cell {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        line-height: 1.05;
+      }
+      .hero-cd-cell + .hero-cd-cell {
+        border-left: 1px solid rgba(139, 101, 52, 0.24);
+      }
+      .hero-cd-num {
+        font-family: 'Cormorant Garamond', 'Playfair Display', serif !important;
+        font-size: clamp(19px, 5vw, 24px) !important;
+        font-weight: 700 !important;
+        color: #1f3326 !important;
+        font-variant-numeric: lining-nums tabular-nums;
+      }
+      .hero-cd-lbl {
+        font-family: 'Montserrat', sans-serif !important;
+        font-size: 8px !important;
+        font-weight: 600 !important;
+        letter-spacing: 0.1em !important;
+        text-transform: uppercase;
+        color: #7a5c32 !important;
+        margin-top: 2px;
+      }
+      #invitation .invitation-couple-name {
+        font-family: 'Great Vibes', 'Alex Brush', 'Greysilya Regular', cursive !important;
+        font-weight: 400 !important;
+      }
+      #invitation .invitation-connector > span:nth-child(2) {
+        font-family: 'Cormorant Garamond', 'Playfair Display', serif !important;
+        font-size: 16px !important;
+        font-style: italic !important;
+        letter-spacing: 0.06em !important;
+        text-transform: lowercase !important;
+      }
+      .rsvp-contact-row {
+        margin: 0;
+        font-family: 'Cormorant Garamond', 'Playfair Display', serif !important;
+        font-size: 16px !important;
+        color: #3d2716 !important;
+      }
+      .rsvp-contact-link {
+        color: #3d2716 !important;
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+      .rsvp-contact-link strong {
+        font-family: 'Montserrat', sans-serif !important;
+        font-size: 13px !important;
+        letter-spacing: 0.04em;
+        color: #7a5524 !important;
+      }
+      .rsvp-contact-link:hover {
+        color: #8b6534 !important;
+        text-decoration: underline;
+      }
+      #itinerary .event-nook-time {
+        white-space: pre-line !important;
       }
 
       /* Clean soft-white theme background matching the floral pillars & curtains */
@@ -1896,6 +2010,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=184"></script>
+    <script type="module" crossorigin src="/assets/index-PE0t8Bmj.js?v=185"></script>
   </body>
 </html>
